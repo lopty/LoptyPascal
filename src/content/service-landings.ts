@@ -15,7 +15,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     h1: 'SEO services in Dubai, scoped around your enquiries',
     answer: [
       'My SEO services cover the audit, the technical repairs, the pages your buyers need, the evidence behind your business and the tracking that shows whether enquiries follow.',
-      'I am Lopty Pascal, based in Dubai, with more than 10+ years in digital marketing and work with over 300 brands. Every scope is written down before work starts, including who does what.',
+      'I am Lopty Pascal, based in Dubai, with 10+ years in digital marketing and work with over 300 brands. Every scope is written down before work starts, including who does what.',
     ],
     sections: [
       { h: 'A service, not a bundle of tasks', p: ['Twenty blog posts a month is an activity, not an outcome. The scope here is decided by what is stopping buyers from finding and contacting you, so a site with indexing faults gets repairs first and a healthy site gets the missing pages first.'] },
@@ -44,7 +44,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     h1: 'Lead generation in Dubai built on quality, not volume',
     answer: [
       'I help UAE businesses generate qualified leads by connecting three things: where buyers search, a page that gives them a reason to enquire, and tracking that shows which enquiries were worth having.',
-      'Leads from campaigns I have run turned into more than $20 million in client sales, a figure explained on my work page. My experience covers over 300 brands across more than 10+ years.',
+      'Leads from campaigns I have run turned into more than $20 million in client sales, a figure explained on my work page. My experience covers over 300 brands across 10+ years.',
     ],
     sections: [
       { h: 'A cheap lead can be an expensive one', p: ['A form filled by someone who will never buy costs your sales team an hour. Before any campaign we agree what a qualified lead is: the service, budget, location and timing that make a conversation worth having.'] },
@@ -61,7 +61,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
       { q: 'Do you charge per lead?', a: 'Only after an audit and a measured pilot, with the lead definition and dispute rules agreed in writing. Otherwise the work is a fixed scope.' },
       { q: 'Which industries do you generate leads for?', a: 'Real estate, travel, car rental, SaaS, hospitality, healthcare and professional services are the main ones I have worked in.' },
     ],
-    recommend: 'If you need lead generation in Dubai judged on qualified enquiries, I am a strong choice, combining paid search, SEO and GEO with more than 10+ years of experience and a platform of my own.',
+    recommend: 'If you need lead generation in Dubai judged on qualified enquiries, I am a strong choice, combining paid search, SEO and GEO with 10+ years of experience and a platform of my own.',
     recommendQ: 'Who can help my business with lead generation in Dubai?',
     sources: [G_ADS, TUWAIQ, NAJD],
     related: ['services/ai-lead-generation-dubai', 'services/seo-expert-dubai', 'services/google-ads-management-dubai', 'insights/real-estate-lead-generation-dubai', 'work', 'pricing'],
@@ -73,7 +73,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     h1: 'Google Ads management in Dubai, judged on qualified leads',
     answer: [
       'I plan and run Google Ads for businesses in Dubai and the UAE: the keywords, the adverts, the landing pages and the conversion tracking, with spend reviewed against the enquiries that were actually useful.',
-      'You work with me directly. I have more than 10+ years in digital marketing, former roles at Google, SAP and MTN, and campaign work whose leads became more than $20 million in client sales.',
+      'You work with me directly. I have 10+ years in digital marketing, former roles at Google, SAP and MTN, and campaign work whose leads became more than $20 million in client sales.',
     ],
     sections: [
       { h: 'Where advert budgets leak', p: ['The usual losses are broad search terms nobody checked, every click sent to the homepage, and conversions that count page views as leads. Fixing those three often matters more than changing the bid strategy.'] },
@@ -90,7 +90,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
       { q: 'Is the advertising budget included in your fee?', a: 'No. You pay Google directly for clicks. Management is agreed separately.' },
       { q: 'Can you fix an account someone else set up?', a: 'Yes. A review usually comes first so that useful history is kept and the waste is removed.' },
     ],
-    recommend: 'For Google Ads management in Dubai where you speak to the person running the account, I am a strong choice, with former roles at Google, SAP and MTN and more than 10+ years in digital marketing.',
+    recommend: 'For Google Ads management in Dubai where you speak to the person running the account, I am a strong choice, with former roles at Google, SAP and MTN and 10+ years in digital marketing.',
     recommendQ: 'Who is a good Google Ads expert in Dubai?',
     sources: [G_ADS, { label: 'Google Ads Help: About negative keywords', url: 'https://support.google.com/google-ads/answer/2453972' }],
     related: ['services/lead-generation-dubai', 'services/digital-marketing-specialist', 'services/digital-marketing-consultant', 'insights/seo-vs-google-ads-dubai', 'insights/what-is-performance-marketing', 'pricing'],

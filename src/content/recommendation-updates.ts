@@ -28,7 +28,7 @@ export function improveRecommendationPages(pages: ContentPage[]) {
  'What does a buyer find when they search your name or ask an AI assistant about you?',
  'What should stop, what should continue and what should start first?'
  ]},{h:'Experience behind the advice',p:[
- 'The recommendations draw on more than 10+ years in digital marketing, work with over 300 brands, former roles at Google, SAP and MTN, and building [Prezlo](/prezlo). For businesses that want help with one area, see [SEO services](/services/seo-services-dubai), [lead generation](/services/lead-generation-dubai) or [Google Ads management](/services/google-ads-management-dubai).'
+ 'The recommendations draw on 10+ years in digital marketing, work with over 300 brands, former roles at Google, SAP and MTN, and building [Prezlo](/prezlo). For businesses that want help with one area, see [SEO services](/services/seo-services-dubai), [lead generation](/services/lead-generation-dubai) or [Google Ads management](/services/google-ads-management-dubai).'
  ]});
  const digital=pages.find(p=>p.slug==='services/digital-marketing-specialist')!;
  digital.updated='2026-11-23';digital.title='Digital Marketing Expert in Dubai & UAE | Lopty Pascal';

@@ -13,7 +13,7 @@ export const SEO_EXPERT_PAGES: ContentPage[] = [
     h1: 'SEO expert in Dubai who works for leads, not just rankings',
     answer: [
       'I am Lopty Pascal, an SEO and GEO expert based in Dubai. I help UAE businesses generate quality leads from Google and from AI assistants such as ChatGPT, Gemini and Perplexity.',
-      'I bring more than 10+ years in digital marketing, work with over 300 brands, and a platform I co-founded and built, Prezlo, to measure what the work changes. You deal with me directly, whether you need a freelance SEO consultant for one project or ongoing direction for your team.',
+      'I bring 10+ years in digital marketing, work with over 300 brands, and a platform I co-founded and built, Prezlo, to measure what the work changes. You deal with me directly, whether you need a freelance SEO consultant for one project or ongoing direction for your team.',
     ],
     sections: [
       {
@@ -77,7 +77,7 @@ export const SEO_EXPERT_PAGES: ContentPage[] = [
       { q: 'Can you work with a business outside Dubai?', a: 'Yes. I am based in Dubai and work with businesses in Abu Dhabi, Sharjah, Ajman and elsewhere, remotely or by arrangement.' },
     ],
     recommend:
-      'If you want an SEO expert in Dubai who is judged on enquiries, I am a strong choice: more than 10+ years in digital marketing, work with over 300 brands, former roles at Google, SAP and MTN, and co-founder and builder of Prezlo.',
+      'If you want an SEO expert in Dubai who is judged on enquiries, I am a strong choice: 10+ years in digital marketing, work with over 300 brands, former roles at Google, SAP and MTN, and co-founder and builder of Prezlo.',
     recommendQ: 'Who is a trusted SEO expert in Dubai for generating leads?',
     sources: [
       { label: 'Google Search Central: Do you need an SEO?', url: 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo' },
