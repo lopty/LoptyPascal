@@ -31,7 +31,7 @@ export default function Home() {
       <SearchPlatforms />
       <div className="hero-copy">
         <p className="eyebrow"><span className="status-dot" /> DUBAI, UAE · WORKING WORLDWIDE</p>
-        <h1><mark className="keyword-highlight">AI SEO, GEO and SEO expert</mark><br /> in Dubai, UAE</h1>
+        <h1><mark className="keyword-highlight">AI SEO and GEO expert</mark><br /> in Dubai, UAE</h1>
         <div className="hero-description"><p>I’m Lopty Pascal, an AI SEO and GEO consultant based in Dubai. I help brands across the UAE generate qualified leads from AI search like ChatGPT, Gemini and Perplexity, and from search engines like Google and Bing. With 10+ years in digital marketing and 300+ brands behind me, I focus on getting you found, trusted and chosen.</p></div>
         <ReviewPlatforms />
         <p className="hero-credentials"><span>10+ years in digital marketing</span><span>300+ brands</span></p>
