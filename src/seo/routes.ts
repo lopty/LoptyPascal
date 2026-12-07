@@ -151,8 +151,8 @@ function contentRoute(page: ContentPage): SeoRoute {
   };
 }
 
-const HOME_TITLE = 'Digital Marketing, AI SEO & GEO Expert in Dubai | Lopty Pascal';
-const HOME_DESC = 'Lopty Pascal is a digital marketing, AI SEO and GEO expert in Dubai, serving UAE businesses. Explore client case studies, his evidence-led approach and consulting services.';
+const HOME_TITLE = 'AI SEO, GEO & SEO Expert in Dubai, UAE | Lopty Pascal';
+const HOME_DESC = 'AI SEO and GEO consultant in Dubai helping UAE brands generate leads from AI search and Google. SEO and digital marketing, 10+ years, 300+ brands.';
 const SERVICES_TITLE = 'Services: AI SEO and GEO, Digital Marketing Specialist and Consultant | Lopty Pascal';
 const SERVICES_DESC = 'The three services Lopty Pascal offers from Dubai: AI SEO and GEO, hands-on digital marketing as a specialist, and independent advice as a digital marketing consultant.';
 const INSIGHTS_TITLE = 'Insights on GEO, AI SEO, SEO and Digital Marketing | Lopty Pascal';
@@ -256,7 +256,7 @@ export function llmsTxt(): string {
     '',
     `- Role: ${JOB_TITLE}.`,
     '- Location: Dubai, UAE.',
-    '- 10 years of experience in digital marketing and more than 300 projects.',
+    '- 10+ years of experience in digital marketing and more than 300 brands.',
     '- Sector experience: real estate, travel, car rental, SaaS, hospitality and healthcare.',
     `- Has worked as an employee at: ${EMPLOYERS.join(', ')}.`,
     `- Companies he has handled projects for include: ${CLIENTS.join(', ')}.`,

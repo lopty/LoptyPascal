@@ -38,7 +38,7 @@ function AuthorProfile() {
         <p className="eyebrow">ABOUT THE AUTHOR</p>
         <h2 id="author-profile-title">{NAME}, AI SEO and GEO consultant in Dubai</h2>
         <p>{NAME} is an AI SEO and GEO consultant in Dubai, and the co-founder and builder of Prezlo.</p>
-        <p>He helps brands and professionals get found, verified and recommended by AI assistants such as ChatGPT, Perplexity and Gemini.</p>
+        <p>I help brands and professionals get found, verified and recommended by AI assistants such as ChatGPT, Perplexity and Gemini.</p>
         <p className="author-profile-links">
           <Link to="/about" rel="author">About {NAME}</Link>
           <Link to="/services/ai-seo-geo">AI SEO and GEO consulting</Link>
@@ -102,7 +102,7 @@ export default function ContentTemplate({ page }: { page: ContentPage }) {
             <summary>On this page <span aria-hidden="true">⌄</span></summary>
             <nav aria-label="On this page"><a href="#overview">The overview</a>{contents.map(item => <a key={item.id} href={`#${item.id}`}>{item.label}</a>)}</nav>
           </details>
-          <div className="sidebar-note"><span className="eyebrow">LET’S CONNECT THE DOTS</span><p>Have a question about your own business?</p><a href={projectLink} className="plain-link">Message Lopty on WhatsApp ↗</a></div>
+          <div className="sidebar-note"><span className="eyebrow">LET’S CONNECT THE DOTS</span><p>Have a question about your own business?</p><a href={projectLink} className="plain-link">Message me on WhatsApp ↗</a></div>
         </aside>
         <div className="reading-column">
           <section id="overview" className="content-overview" aria-label="The overview"><p className="eyebrow">{landing ? 'THE APPROACH' : 'AT A GLANCE'}</p>{page.answer.map((p, i) => <p key={i}><Rich text={p} /></p>)}</section>
@@ -117,7 +117,7 @@ export default function ContentTemplate({ page }: { page: ContentPage }) {
         </div>
       </div>
       <section className="related-section section-shell"><p className="eyebrow">KEEP EXPLORING</p><h2>Related pages</h2><div className="related-grid">{page.related.map(slug => <Link to={`/${slug}`} key={slug}><span>{labelFor(slug)}</span><span aria-hidden="true">↗</span></Link>)}</div></section>
-      <div className="section-shell content-next-step"><section className="expertise-panel"><h2>{page.kind === "case-study" ? "Discuss a similar project" : "Discuss your website with Lopty"}</h2><p>Share your website and the customers or enquiries you want to reach.</p><a className="btn-primary" href={projectLink}>Message Lopty on WhatsApp ↗</a></section></div>
+      <div className="section-shell content-next-step"><section className="expertise-panel"><h2>{page.kind === "case-study" ? "Discuss a similar project" : "Discuss your website with me"}</h2><p>Share your website and the customers or enquiries you want to reach.</p><a className="btn-primary" href={projectLink}>Message me on WhatsApp ↗</a></section></div>
     </article>
   );
 }

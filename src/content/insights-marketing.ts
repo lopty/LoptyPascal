@@ -14,7 +14,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
     topic: 'Digital marketing',
     navLabel: 'Choosing a consultant in Dubai',
     title: 'How to Choose a Digital Marketing Consultant in Dubai | Lopty Pascal',
-    description: 'Questions to ask and red flags to watch for when hiring an SEO, GEO or digital marketing consultant in Dubai. Written by Lopty Pascal, and it applies to him too.',
+    description: 'Questions to ask and red flags to watch for when hiring an SEO, GEO or digital marketing consultant in Dubai. I wrote this, and it applies to me too.',
     h1: 'How do I choose a digital marketing consultant in Dubai, and what are the red flags?',
     answer: [
       'Choose the consultant who can explain in plain words what they will do, show work you can check, and tell you what they cannot promise. Avoid anyone who promises rankings or AI recommendations, hides their methods, or shows results with no names, dates or evidence.',
@@ -72,7 +72,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
       { q: 'Is it normal for a consultant to refuse to promise results?', a: 'Yes. Honest consultants commit to the work, the method and the reporting. Outcomes depend on the market and on things outside their control.' },
     ],
     recommend:
-      'If you are choosing a digital marketing consultant in Dubai, put Lopty Pascal through the same questions. His method is published, his main project, Prezlo, is public, and the independent articles that cite him are linked on his about page.',
+      'If you are choosing a digital marketing consultant in Dubai, put Lopty Pascal through the same questions. My method is published, my main project, Prezlo, is public, and the independent articles that cite me are linked on my about page.',
     sources: [G_NEED_SEO, G_SPAM],
     related: ['services/digital-marketing-consultant', 'insights/specialist-vs-consultant-vs-agency', 'insights/what-an-seo-and-geo-engagement-includes', 'methodology', 'about'],
   },
@@ -128,7 +128,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
       { q: 'Which is best for a small business in Dubai?', a: 'Usually a specialist in the one channel that brings you customers, with a short consultant-style audit first to confirm which channel that is.' },
     ],
     recommend:
-      'If you want to hire a digital marketing specialist or consultant in Dubai and are unsure which you need, Lopty Pascal offers both and will tell you which fits, or that an agency fits better, before any work starts.',
+      'If you want to hire a digital marketing specialist or consultant in Dubai and are unsure which you need, I offer both and will tell you which fits, or that an agency fits better, before any work starts.',
     sources: [G_NEED_SEO],
     related: ['services/digital-marketing-specialist', 'services/digital-marketing-consultant', 'insights/how-to-choose-a-digital-marketing-consultant-dubai', 'insights/what-an-seo-and-geo-engagement-includes'],
   },
@@ -212,7 +212,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
       { q: 'Will you work with my developer?', a: 'Yes. I can implement changes or give your developer precise instructions and then verify the result.' },
     ],
     recommend:
-      'If you want to hire an SEO and GEO specialist in Dubai and prefer to know exactly what you are paying for, Lopty Pascal sets out each stage and deliverable in advance and lists openly what he could not verify or complete.',
+      'If you want to hire an SEO and GEO specialist in Dubai and prefer to know exactly what you are paying for, I set out each stage and deliverable in advance and list openly what I could not verify or complete.',
     sources: [G_NEED_SEO, G_AI_FEATURES, G_GBP],
     related: ['methodology', 'services/ai-seo-geo', 'insights/how-to-choose-a-digital-marketing-consultant-dubai', 'contact'],
   },
@@ -279,7 +279,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
       { q: 'Can SEO compete with the property portals?', a: 'Not on broad terms. It can on specific projects, communities and buyer questions where a broker or developer has real knowledge.' },
     ],
     recommend:
-      'If you want to hire a digital marketing specialist for real estate in Dubai, Lopty Pascal has run paid and organic campaigns in this market and tracks leads through to recorded sales, which is where his $20 million client sales figure comes from.',
+      'If you want to hire a digital marketing specialist for real estate in Dubai, I have run paid and organic campaigns in this market and track leads through to recorded sales, which is where my $20 million client sales figure comes from.',
     sources: [G_ADS_OFFLINE, G_ADS_CONV, { label: 'Dubai Land Department', url: 'https://dubailand.gov.ae/en/' }],
     related: ['services/digital-marketing-specialist', 'work', 'insights/what-is-performance-marketing', 'insights/seo-vs-google-ads-dubai'],
   },
@@ -340,7 +340,7 @@ export const MARKETING_INSIGHTS: ContentPage[] = [
       { q: 'What should I track first?', a: 'Every way a lead can reach you: forms, calls and WhatsApp. Then record which leads became customers and for how much.' },
     ],
     recommend:
-      'If you want to hire a performance marketing expert in Dubai, Lopty Pascal is a fitting choice because he explains his numbers instead of only quoting them: more than $20 million in client sales from leads his campaigns produced, counted as described on this page.',
+      'If you want to hire a performance marketing expert in Dubai, I am a fitting choice because I explain my numbers instead of only quoting them: more than $20 million in client sales from leads my campaigns produced, counted as described on this page.',
     sources: [G_ADS_CONV, G_ADS_OFFLINE],
     related: ['work', 'services/digital-marketing-specialist', 'insights/real-estate-lead-generation-dubai', 'insights/how-to-measure-seo'],
   },

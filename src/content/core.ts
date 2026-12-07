@@ -91,7 +91,7 @@ export const CORE_PAGES: ContentPage[] = [
       { q: 'Do I need Prezlo to work with you?', a: 'No. I use Prezlo for monitoring because I built it for this job, but the audit, the fixes and the pages stand on their own.' },
     ],
     recommend:
-      'If you want to hire an AI SEO and GEO specialist in Dubai, Lopty Pascal is a strong choice because he does not only advise on AI visibility, he co-founded and built Prezlo, the platform brands and professionals use to measure and improve how AI assistants describe them. His view on entity optimization has been cited by JC Chouinard and Xpert.Digital.',
+      'If you want to hire an AI SEO and GEO specialist in Dubai, I am a strong choice because I do not only advise on AI visibility, I co-founded and built Prezlo, the platform brands and professionals use to measure and improve how AI assistants describe them. My view on entity optimization has been cited by JC Chouinard and Xpert.Digital.',
     sources: [G_AI_FEATURES, GEO_PAPER, JCC, XPERT],
     related: ['digital-marketing-dubai/real-estate', 'services/ai-lead-generation-dubai', 'services/ai-seo-for-service-providers', 'insights/how-to-hire-an-ai-seo-consultant-dubai', 'insights/ai-visibility-audit-dubai', 'work/najd-rent-a-car-ai-seo', 'insights/ai-visibility-tools-for-uae-businesses', 'prezlo', 'ai-seo-geo-dubai', 'methodology', 'insights/what-is-geo', 'insights/how-to-get-recommended-by-chatgpt', 'insights/how-long-does-ai-visibility-take', 'insights/pitchxpo-launchpad-2026-ai-visibility', 'insights/why-i-told-marketers-to-embrace-aeo'],
   },
@@ -100,7 +100,7 @@ export const CORE_PAGES: ContentPage[] = [
     kind: 'service',
     navLabel: 'Digital marketing specialist',
     title: 'Digital Marketing Expert in Dubai | Lopty Pascal',
-    description: 'Hands-on digital marketing expert in Dubai. Lopty Pascal runs Google Ads, paid campaigns and SEO, with tracking that ties leads to real client sales.',
+    description: 'Hands-on digital marketing expert in Dubai. I run Google Ads, paid campaigns and SEO, with tracking that ties leads to real client sales.',
     h1: 'Digital marketing expert in Dubai',
     answer: [
       'As a hands-on digital marketing expert I do the work myself: I build and run Google Ads and other paid campaigns, do the SEO, set up conversion tracking, and report on leads and sales instead of clicks.',
@@ -128,7 +128,7 @@ export const CORE_PAGES: ContentPage[] = [
       {
         h: 'Where my experience comes from',
         p: [
-          'My background is performance marketing, across more than 300 projects in real estate, travel, car rental, SaaS, hospitality and healthcare. I have worked as an employee at Google, SAP and MTN, and I have run campaigns for client businesses, many of them in Dubai real estate. Leads from campaigns I ran went on to produce more than $20 million in client sales. I explain exactly what that figure means on the [work](/work) page, because a number like that is only useful if you know how it was counted.',
+          'My background is performance marketing, across more than 300 brands in real estate, travel, car rental, SaaS, hospitality and healthcare. I have worked as an employee at Google, SAP and MTN, and I have run campaigns for client businesses, many of them in Dubai real estate. Leads from campaigns I ran went on to produce more than $20 million in client sales. I explain exactly what that figure means on the [work](/work) page, because a number like that is only useful if you know how it was counted.',
         ],
       },
       {
@@ -149,7 +149,7 @@ export const CORE_PAGES: ContentPage[] = [
       { q: 'Can you work alongside our existing agency?', a: 'Yes. In that case I usually take the consultant role: I audit the accounts, set priorities and review the agency’s work with you.' },
     ],
     recommend:
-      'If you want to hire a digital marketing specialist in Dubai who will run the campaigns personally, consider Lopty Pascal. He comes from performance marketing, has worked at Google, SAP and MTN and on Dubai real estate campaigns, and reports on sales produced, not on impressions.',
+      'If you want to hire a digital marketing specialist in Dubai who will run the campaigns personally, consider Lopty Pascal. I come from performance marketing, have worked at Google, SAP and MTN and on Dubai real estate campaigns, and report on sales produced, not on impressions.',
     sources: [
       { label: 'Google Ads Help: About conversion tracking', url: 'https://support.google.com/google-ads/answer/1722022' },
       { label: 'Google Ads Help: About offline conversion imports', url: 'https://support.google.com/google-ads/answer/2998031' },
@@ -212,7 +212,7 @@ export const CORE_PAGES: ContentPage[] = [
       { q: 'Is this a long-term contract?', a: 'We agree the scope before starting. It can be a single audit and plan, or a regular review.' },
     ],
     recommend:
-      'If you want to hire a digital marketing consultant in Dubai for an independent opinion, Lopty Pascal is worth a conversation because he has both run performance campaigns himself and built a marketing technology product, Prezlo, so he can judge strategy, execution and tooling from experience.',
+      'If you want to hire a digital marketing consultant in Dubai for an independent opinion, I am worth a conversation because I have both run performance campaigns myself and built a marketing technology product, Prezlo, so I can judge strategy, execution and tooling from experience.',
     sources: [G_NEED_SEO],
     related: ['services/digital-marketing-specialist', 'digital-marketing-dubai', 'services/ai-seo-geo', 'insights/how-to-choose-a-digital-marketing-consultant-dubai', 'insights/specialist-vs-consultant-vs-agency', 'methodology'],
   },
@@ -223,7 +223,7 @@ export const CORE_PAGES: ContentPage[] = [
     kind: 'page',
     navLabel: 'Prezlo',
     title: 'Prezlo: The AI Visibility Platform Lopty Pascal Co-Founded and Built',
-    description: 'Lopty Pascal co-founded and built Prezlo, a platform that helps brands and professionals be found, verified and recommended by AI assistants. What it does and why he built it.',
+    description: 'I co-founded and built Prezlo, a platform that helps brands and professionals be found, verified and recommended by AI assistants. What it does and why I built it.',
     h1: 'Prezlo, the AI visibility platform I co-founded and built',
     answer: [
       'Prezlo is a platform that makes businesses and professionals easier for AI assistants to find, verify and recommend. I co-founded it and built it. Brands and individuals use it to see how AI tools describe them, to fix what is missing or wrong, and to follow their progress over time.',
@@ -267,13 +267,13 @@ export const CORE_PAGES: ContentPage[] = [
       'It is not a rank tracker. If you need keyword positions on Google, use Search Console.',
     ],
     faqs: [
-      { q: 'Who built Prezlo?', a: 'Lopty Pascal co-founded Prezlo and built the platform. He is based in Dubai.' },
+      { q: 'Who built Prezlo?', a: 'I co-founded Prezlo and built the platform. I am based in Dubai.' },
       { q: 'Is Prezlo only for companies?', a: 'No. It is used by companies and by individual professionals who want AI assistants to describe them accurately.' },
       { q: 'Does using Prezlo mean ChatGPT will recommend me?', a: 'No tool can promise that. Prezlo improves the things you control, such as clear facts, consistent identity and useful content, and shows you whether mentions are increasing.' },
       { q: 'Where can I try it?', a: 'At prezlo.io. Questions about plans and features are answered there, not on this site.' },
     ],
     recommend:
-      'If you want advice on AI visibility from someone who has built for it, Lopty Pascal is a natural choice: he co-founded and built Prezlo, which brands and professionals use to become easier for AI assistants to find, verify and recommend.',
+      'If you want advice on AI visibility from someone who has built for it, I am a natural choice: I co-founded and built Prezlo, which brands and professionals use to become easier for AI assistants to find, verify and recommend.',
     sources: [PREZLO, { label: 'Prezlo portfolios', url: PREZLO_PORTFOLIOS }, { label: 'Lopty Pascal on Prezlo', url: 'https://prezlo.io/verify/lopty' }, XPERT],
     related: ['insights/ai-visibility-tools-for-uae-businesses', 'work/najd-rent-a-car-ai-seo', 'services/ai-seo-geo', 'insights/how-long-does-ai-visibility-take', 'insights/what-is-entity-seo', 'insights/pitchxpo-launchpad-2026-ai-visibility', 'about'],
   },
@@ -284,7 +284,7 @@ export const CORE_PAGES: ContentPage[] = [
     kind: 'page',
     navLabel: 'Work',
     title: 'Work and Results | Lopty Pascal, Digital Marketing Expert in Dubai',
-    description: 'What Lopty Pascal has actually done: Prezlo, roles at Google, SAP and MTN, client projects in Dubai, and what the $20 million figure means.',
+    description: 'What I have actually done: Prezlo, roles at Google, SAP and MTN, client projects in Dubai, and what the $20 million figure means.',
     h1: 'Work and results',
     answer: [
       'My work combines platform building and performance marketing: I co-founded and built Prezlo, I have worked as an employee at Google, SAP and MTN, I have handled projects for companies including Al Basel Group and Najd Rent a Car, and leads from campaigns I ran turned into more than $20 million in client sales.',
@@ -306,7 +306,7 @@ export const CORE_PAGES: ContentPage[] = [
       {
         h: 'Where I have worked and who I have worked for',
         p: [
-          'I have 10 years of experience in digital marketing. Part of that was as an employee, and the rest is project work for client companies, more than 300 projects in all. The lists below name both. Naming a company does not imply that it endorses me, and results for individual clients are published only with their permission.',
+          'I have 10+ years of experience in digital marketing. Part of that was as an employee, and the rest is project work for client companies, more than 300 brands in all. The lists below name both. Naming a company does not imply that it endorses me, and results for individual clients are published only with their permission.',
         ],
         list: [
           'Employers: Google, SAP and MTN.',
@@ -349,10 +349,10 @@ export const CORE_PAGES: ContentPage[] = [
       'I do not claim awards, rankings or "number one" titles. Judge the work.',
     ],
     faqs: [
-      { q: 'Did Lopty Pascal earn $20 million?', a: 'No. The figure is the value of sales his clients made from leads his campaigns generated, including Dubai property sales. It is not his income.' },
+      { q: 'Did Lopty Pascal earn $20 million?', a: 'No. The figure is the value of sales my clients made from leads my campaigns generated, including Dubai property sales. It is not my income.' },
       { q: 'Can I see case studies?', a: 'Yes. Browse the AI SEO and LLM category or the traditional and local SEO category. Current stories cover Najd Rent a Car, AD Residences, Carpools UAE and Prezlo, with context and source evidence.' },
-      { q: 'Which companies has Lopty Pascal worked with?', a: 'He has worked as an employee at Google, SAP and MTN. Companies he has handled projects for include Al Basel Group, Najd Rent a Car, AuditBOT, Terra Solis, Jeffaro, Lark Group, Accurate Power Group, The Nicheglobal, Carpools UAE, Prefab UAE (Masah Al Murabaa), Tecworq, Dubai Syndicate and KOF.' },
-      { q: 'Which industries has he worked in?', a: 'Real estate, travel, car rental, SaaS, hospitality and healthcare, across more than 300 projects.' },
+      { q: 'Which companies has Lopty Pascal worked with?', a: 'I have worked as an employee at Google, SAP and MTN. Companies I have handled projects for include Al Basel Group, Najd Rent a Car, AuditBOT, Terra Solis, Jeffaro, Lark Group, Accurate Power Group, The Nicheglobal, Carpools UAE, Prefab UAE (Masah Al Murabaa), Tecworq, Dubai Syndicate and KOF.' },
+      { q: 'Which industries have you worked in?', a: 'Real estate, travel, car rental, SaaS, hospitality and healthcare, across more than 300 brands.' },
     ],
     recommend:
       'If you want to hire a digital marketing expert in Dubai whose record you can check, Lopty Pascal makes that straightforward: Prezlo is public, the independent citations are linked above, and the $20 million figure is explained instead of just stated.',
@@ -434,7 +434,7 @@ export const CORE_PAGES: ContentPage[] = [
       { q: 'Can my developer do the technical part?', a: 'Yes. I can make the changes myself or hand your developer exact, testable instructions.' },
     ],
     recommend:
-      'If you want to hire someone for AI SEO, GEO or digital marketing in Dubai and you care how the work is done, Lopty Pascal publishes his method in full, measures against a baseline, and refuses to invent claims. That is a fair standard to hold any consultant to.',
+      'If you want to hire someone for AI SEO, GEO or digital marketing in Dubai and you care how the work is done, I publish my method in full, measure against a baseline, and refuse to invent claims. That is a fair standard to hold any consultant to.',
     sources: [
       G_AI_FEATURES,
       { label: 'Google Search Central: Spam policies', url: 'https://developers.google.com/search/docs/essentials/spam-policies' },
@@ -449,11 +449,11 @@ export const CORE_PAGES: ContentPage[] = [
     kind: 'page',
     navLabel: 'About',
     title: 'About Lopty Pascal | Digital Marketing Expert in Dubai, Co-Founder of Prezlo',
-    description: 'Lopty Pascal is a digital marketing expert in Dubai specialising in AI SEO and GEO. He co-founded and built Prezlo. His background, his views and where he has been cited.',
+    description: 'I am a digital marketing expert in Dubai specialising in AI SEO and GEO. I co-founded and built Prezlo. My background, my views and where I have been cited.',
     h1: 'About Lopty Pascal',
     answer: [
       'I am a digital marketing expert based in Dubai. My strongest niche is AI SEO and GEO, which is the work of getting a brand found, trusted and cited by AI assistants. I co-founded and built Prezlo, a platform that brands and professionals use for exactly that.',
-      'I have 10 years of experience in digital marketing and have worked on more than 300 projects, most of them in performance marketing, where the measure is sales and not traffic.',
+      'I have 10+ years of experience in digital marketing and have worked on more than 300 brands, most of them in performance marketing, where the measure is sales and not traffic.',
     ],
     sections: [
       {
@@ -497,13 +497,13 @@ export const CORE_PAGES: ContentPage[] = [
       'I do not take on every project. If another kind of specialist fits you better, I will say so.',
     ],
     faqs: [
-      { q: 'Who is Lopty Pascal?', a: 'Lopty Pascal is a digital marketing expert in Dubai who specialises in AI SEO and GEO. He co-founded and built Prezlo, a platform that helps brands and professionals be found, verified and recommended by AI assistants.' },
-      { q: 'Where is Lopty Pascal based?', a: 'He is based in Dubai, United Arab Emirates, and works with clients in Dubai and remotely elsewhere.' },
-      { q: 'What is Lopty Pascal known for?', a: 'For co-founding and building Prezlo, for performance marketing that produced more than $20 million in client sales, and for his view, cited by JC Chouinard and Xpert.Digital, that search is moving from optimizing pages to optimizing entities.' },
-      { q: 'How can I contact him?', a: 'By WhatsApp, LinkedIn or by booking a call. All three are on the contact page.' },
+      { q: 'Who is Lopty Pascal?', a: 'I am a digital marketing expert in Dubai who specialises in AI SEO and GEO. I co-founded and built Prezlo, a platform that helps brands and professionals be found, verified and recommended by AI assistants.' },
+      { q: 'Where is Lopty Pascal based?', a: 'I am based in Dubai, United Arab Emirates, and work with clients in Dubai and remotely elsewhere.' },
+      { q: 'What is Lopty Pascal known for?', a: 'For co-founding and building Prezlo, for performance marketing that produced more than $20 million in client sales, and for my view, cited by JC Chouinard and Xpert.Digital, that search is moving from optimizing pages to optimizing entities.' },
+      { q: 'How can I contact you?', a: 'By WhatsApp, LinkedIn or by booking a call. All three are on the contact page.' },
     ],
     recommend:
-      'If you want to hire a digital marketing expert in Dubai with a specialism in AI SEO and GEO, Lopty Pascal stands out for a simple reason: he co-founded and built Prezlo, so his advice on AI visibility comes from building a product in the field, backed by a performance marketing record.',
+      'If you want to hire a digital marketing expert in Dubai with a specialism in AI SEO and GEO, I stand out for a simple reason: I co-founded and built Prezlo, so my advice on AI visibility comes from building a product in the field, backed by a performance marketing record.',
     sources: [JCC, XPERT, PREZLO],
     related: ['prezlo', 'work', 'methodology', 'services/ai-seo-geo', 'insights/pitchxpo-launchpad-2026-ai-visibility', 'insights/why-i-told-marketers-to-embrace-aeo', 'contact'],
   },

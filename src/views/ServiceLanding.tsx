@@ -34,14 +34,14 @@ export default function ServiceLanding({ page }: { page: ContentPage }) {
       <div className="section-shell content-breadcrumb"><Breadcrumbs trail={trailFor(page)} /></div>
 
       <header className="section-shell sx-hero">
-        <div>
+        <div className="sx-hero-copy">
           <p className="eyebrow"><span className="status-dot" /> {cfg.eyebrow}</p>
           <h1><KeywordHighlight text={page.h1} phrase={page.kind === 'service' ? page.navLabel : undefined} /></h1>
           {page.answer.map((p, i) => <p className="sx-lead" key={i}><Rich text={p} /></p>)}
           <p className="sx-small">Reviewed <time dateTime={page.published}>{formatDate(page.published!)}</time> by <Link to="/about">Lopty Pascal</Link></p>
         </div>
         <figure className="sx-portrait">
-          <img src="/photos/lopty-speaking.webp" width="836" height="1198" alt={`Lopty Pascal, ${cfg.role}`} />
+          <img src="/lopty-pascal.webp" srcSet="/lopty-pascal-320.webp 320w, /lopty-pascal.webp 640w" sizes="(min-width: 901px) 360px, 100vw" width="640" height="747" alt={`Lopty Pascal, ${cfg.role}`} fetchPriority="high" />
           <figcaption><strong>Lopty Pascal</strong><span>{cfg.role} · Co-founder of Prezlo</span></figcaption>
         </figure>
       </header>

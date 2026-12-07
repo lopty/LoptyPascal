@@ -9,10 +9,10 @@ import { ReviewPlatforms } from '../components/ReviewPlatforms';
 import { CalendarIcon } from '../components/BookingPrompt';
 
 export const HOME_FAQS = [
-  { q: 'Who is Lopty Pascal?', a: 'Lopty Pascal is a senior digital marketing expert and consultant in Dubai with 10 years of experience and more than 300 projects. His specialism is AI SEO and GEO, and he is the co-founder and builder of Prezlo, an AI visibility platform.' },
-  { q: 'What does Lopty Pascal do?', a: 'He offers three services: AI SEO and GEO, hands-on digital marketing as a specialist, and independent advice as a digital marketing consultant.' },
-  { q: 'What is Prezlo?', a: 'Prezlo is a platform that makes businesses and professionals easier for AI assistants to find, verify and recommend. Lopty co-founded and built it.' },
-  { q: 'Does he promise rankings or AI recommendations?', a: 'No. Nobody controls search results or AI answers. He commits to the work, the method and honest reporting.' },
+  { q: 'Who is Lopty Pascal?', a: 'I am a senior digital marketing expert and consultant in Dubai with 10+ years of experience and more than 300 brands. My specialism is AI SEO and GEO, and I am the co-founder and builder of Prezlo, an AI visibility platform.' },
+  { q: 'What does Lopty Pascal do?', a: 'I offer three services: AI SEO and GEO, hands-on digital marketing as a specialist, and independent advice as a digital marketing consultant.' },
+  { q: 'What is Prezlo?', a: 'Prezlo is a platform that makes businesses and professionals easier for AI assistants to find, verify and recommend. I co-founded and built it.' },
+  { q: 'Do you promise rankings or AI recommendations?', a: 'No. Nobody controls search results or AI answers. I commit to the work, the method and honest reporting.' },
 ];
 const serviceCopy = [
   { icon: '◎', title: 'Be found in the next era of search.', copy: 'Document your trust signals, position your strongest outcomes, and connect your expertise through knowledge graphs.', tags: 'AI SEO / GEO / Organic search' },
@@ -31,10 +31,10 @@ export default function Home() {
       <SearchPlatforms />
       <div className="hero-copy">
         <p className="eyebrow"><span className="status-dot" /> DUBAI, UAE · WORKING WORLDWIDE</p>
-        <h1><mark className="keyword-highlight">AI SEO expert</mark><br /> in Dubai</h1>
-        <div className="hero-description"><p>Lopty Pascal is a senior digital marketing consultant and AI SEO expert in Dubai. He combines traditional SEO and GEO to help UAE brands get found on Google, recommended in AI search and chosen by the right customers.</p></div>
+        <h1><mark className="keyword-highlight">AI SEO, GEO and SEO expert</mark><br /> in Dubai, UAE</h1>
+        <div className="hero-description"><p>I’m Lopty Pascal, an AI SEO and GEO consultant based in Dubai. I help brands across the UAE generate qualified leads from AI search like ChatGPT, Gemini and Perplexity, and from search engines like Google and Bing. With 10+ years in digital marketing and 300+ brands behind me, I focus on getting you found, trusted and chosen.</p></div>
         <ReviewPlatforms />
-        <p className="hero-credentials"><span>10 years in digital marketing</span><span>300+ projects</span></p>
+        <p className="hero-credentials"><span>10+ years in digital marketing</span><span>300+ brands</span></p>
         <Link className="hero-work-link plain-link" to="/work">Explore my work <span aria-hidden="true">↓</span></Link>
         <p className="hero-founder">CO-FOUNDER & BUILDER OF <Link to="/prezlo">prezlo<span>↗</span></Link></p>
       </div>
@@ -42,13 +42,13 @@ export default function Home() {
         <img src="/lopty-pascal.webp" srcSet="/lopty-pascal-320.webp 320w, /lopty-pascal.webp 640w" sizes="(min-width: 901px) 430px, 85vw" width="640" height="747" alt="Lopty Pascal, AI SEO and GEO expert in Dubai" fetchPriority="high" />
       </figure>
     </section>
-    <section className="stats-band"><div className="section-shell stats-grid"><div><strong>10<span> years</span></strong><p>In digital marketing</p></div><div><strong>300<span>+</span></strong><p>Projects across sectors</p></div><div><strong>$20<span> million+</span></strong><p>Client sales from campaign leads*</p></div><div><strong>Built<span> Prezlo</span></strong><p>From practice to product</p></div></div><p className="stats-note section-shell">*Client sales generated through campaign leads, including property transactions. <Link to="/work">How this figure is counted ↗</Link></p></section>
+    <section className="stats-band"><div className="section-shell stats-grid"><div><strong>10+<span> years</span></strong><p>In digital marketing</p></div><div><strong>300<span>+</span></strong><p>Brands across sectors</p></div><div><strong>$20<span> million+</span></strong><p>Client sales from campaign leads*</p></div><div><strong>Built<span> Prezlo</span></strong><p>From practice to product</p></div></div><p className="stats-note section-shell">*Client sales generated through campaign leads, including property transactions. <Link to="/work">How this figure is counted ↗</Link></p></section>
     <section className="client-section section-shell" aria-labelledby="clients-heading"><div className="strip-heading"><p id="clients-heading" className="eyebrow">BRANDS I’VE WORKED WITH</p><Link to="/work" className="plain-link">The work behind the names ↗</Link></div><ul className="brand-grid">{featuredBrands.map(name => <li key={name}>{brandLogos[name] ? <img src={brandLogos[name].src} className={brandLogos[name].className} width="180" height="60" alt={`${name} brand logo`} loading="lazy" /> : <span className="brand-name">{name === 'Prefab UAE (Masah Al Murabaa)' ? <>Prefab UAE<small>Masah Al Murabaa</small></> : name}</span>}</li>)}</ul></section>
     <div className="trust-reference-strip section-shell"><span className="eyebrow">MY ENTITY SEO PERSPECTIVE, REFERENCED BY</span>{MENTIONS.map(m => <a key={m.url} href={m.url} rel="noopener">{m.publisher} <span aria-hidden="true">↗</span></a>)}</div>
     <section className="section-shell home-section client-attribution" aria-labelledby="client-attribution-heading"><div className="section-heading"><div><p className="eyebrow">IN THE CLIENT’S OWN WORDS</p><h2 id="client-attribution-heading">Work they can speak to.</h2></div><p>Client-published accounts of the collaboration, with the original source available to read.</p></div><div className="client-source-grid">
-      <article><h3>Najd Rent a Car</h3><blockquote>“What we value is the connection between analytical work and practical improvements”</blockquote><p>Najd names Lopty as its hired AI SEO and GEO consultant and explains the buyer-focused work.</p><a className="plain-link" href="https://najdrentacar.com/guides/ai-seo-geo-strategy-car-rental-dubai/">Read Najd’s assessment ↗</a></article>
-      <article><h3>Tuwaiq Travel</h3><p>Tuwaiq names Lopty as the expert guiding its AI search strategy and explains the website structure, business evidence and use of Prezlo.</p><a className="plain-link" href="https://tuwaiq.ae/how-we-build-trust-in-ai-search/">Read Tuwaiq’s explanation ↗</a></article>
-      <article><h3>NXTSTAR</h3><p>NXTSTAR describes how working with Lopty helped connect its services, customer needs and evidence with the questions prospective buyers ask.</p><a className="plain-link" href="https://www.nxtstar.ae/blog/ai-seo-geo-strategy-uae-business-setup">Read NXTSTAR’s account ↗</a></article>
+      <article><h3>Najd Rent a Car</h3><blockquote>“What we value is the connection between analytical work and practical improvements”</blockquote><p>Najd names me as its hired AI SEO and GEO consultant and explains the buyer-focused work.</p><a className="plain-link" href="https://najdrentacar.com/guides/ai-seo-geo-strategy-car-rental-dubai/">Read Najd’s assessment ↗</a></article>
+      <article><h3>Tuwaiq Travel</h3><p>Tuwaiq names me as the expert guiding its AI search strategy and explains the website structure, business evidence and use of Prezlo.</p><a className="plain-link" href="https://tuwaiq.ae/how-we-build-trust-in-ai-search/">Read Tuwaiq’s explanation ↗</a></article>
+      <article><h3>NXTSTAR</h3><p>NXTSTAR describes how working with me helped connect its services, customer needs and evidence with the questions prospective buyers ask.</p><a className="plain-link" href="https://www.nxtstar.ae/blog/ai-seo-geo-strategy-uae-business-setup">Read NXTSTAR’s account ↗</a></article>
     </div></section>
     <section className="section-shell home-section home-manifesto"><h2>Work with me on search in the UAE</h2><p>I help UAE businesses connect AI visibility research with website changes, buyer content and better enquiry tracking. Message me about your project, read how I work as an <Link to="/services/seo-expert-dubai" className="text-link">SEO expert in Dubai</Link>, or meet the implementation team at <a href="https://tryprezlo.com/">TryPrezlo</a>.</p><a className="btn-primary" href={CONTACT.whatsapp}>Discuss the work on WhatsApp ↗</a></section>
     <section className="section-shell home-section home-services" aria-labelledby="services-heading">

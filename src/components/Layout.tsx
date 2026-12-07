@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useRevealMotion } from './useRevealMotion';
 import { BookingPrompt, CalendarIcon } from './BookingPrompt';
-import { BIO, CONTACT, NAME, NAV, PROFILES } from '../site';
+import { BIO_FOOTER, CONTACT, NAME, NAV, PROFILES } from '../site';
 
 // Renders [label](/path) and [label](https://...) inside copy as real links.
 export function Rich({ text }: { text: string }) {
@@ -59,7 +59,7 @@ function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[2fr_1fr_1fr]">
         <div>
           <p className="font-serif text-lg font-bold text-black">{NAME}</p>
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-black/70">{BIO}</p>
+          <p className="mt-3 max-w-md text-sm leading-relaxed text-black/70">{BIO_FOOTER}</p>
           <p className="mt-3 text-sm text-black/70">Dubai, United Arab Emirates</p>
         </div>
         <div>

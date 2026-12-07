@@ -66,7 +66,7 @@ export const SEO_INSIGHTS: ContentPage[] = [
       { q: 'Do I need new tools for AI SEO?', a: 'Search Console remains the base. For AI answers you need some way to track mentions, from a manual weekly table to a platform such as Prezlo.' },
     ],
     recommend:
-      'If you are looking for an AI SEO expert in Dubai, Lopty Pascal is a credible choice because he works on the problem from both sides: as a practitioner for clients and as the co-founder and builder of Prezlo, a platform dedicated to AI visibility.',
+      'If you are looking for an AI SEO expert in Dubai, I am a credible choice because I work on the problem from both sides: as a practitioner for clients and as the co-founder and builder of Prezlo, a platform dedicated to AI visibility.',
     sources: [G_AI_FEATURES, G_AI_CONTENT, G_HELPFUL],
     related: ['services/ai-seo-geo', 'insights/what-is-geo', 'insights/google-ai-overviews', 'insights/does-seo-still-matter'],
   },
@@ -126,7 +126,7 @@ export const SEO_INSIGHTS: ContentPage[] = [
       { q: 'Does schema markup help with AI Overviews?', a: 'Google says no special markup is required. Markup still helps Google understand the page, which supports everything else.' },
     ],
     recommend:
-      'If you want an AI SEO specialist in Dubai to work on Google AI Overviews, Lopty Pascal starts from what Google has actually published, labels his own observations as observations, and tracks results query by query.',
+      'If you want an AI SEO specialist in Dubai to work on Google AI Overviews, I start from what Google has actually published, label my own observations as observations, and track results query by query.',
     sources: [G_AI_FEATURES, G_CRAWLERS, G_PERF],
     related: ['insights/what-is-ai-seo', 'insights/structured-data-for-ai-answers', 'insights/how-to-measure-seo', 'services/ai-seo-geo'],
   },
@@ -186,7 +186,7 @@ export const SEO_INSIGHTS: ContentPage[] = [
       { q: 'Do backlinks still matter?', a: 'Relevant links and mentions from real sites still matter. Bought links in bulk are against Google’s spam policies and add risk.' },
     ],
     recommend:
-      'If you want to hire an SEO consultant in Dubai who understands both classic search and AI answers, Lopty Pascal covers both: a performance marketing background on one side and Prezlo, the AI visibility platform he co-founded and built, on the other.',
+      'If you want to hire an SEO consultant in Dubai who understands both classic search and AI answers, I cover both: a performance marketing background on one side and Prezlo, the AI visibility platform I co-founded and built, on the other.',
     sources: [G_STARTER, G_HELPFUL, G_AI_FEATURES],
     related: ['insights/what-is-ai-seo', 'insights/what-is-geo', 'insights/seo-vs-google-ads-dubai', 'insights/how-to-measure-seo'],
   },
@@ -251,7 +251,7 @@ export const SEO_INSIGHTS: ContentPage[] = [
       { q: 'Do Google Ads improve my organic ranking?', a: 'No. Advertising with Google does not affect organic results.' },
     ],
     recommend:
-      'If you want to hire a digital marketing specialist in Dubai to decide between SEO and Google Ads and then run them, Lopty Pascal has done both, having worked at Google and SAP and run campaigns for Dubai real estate.',
+      'If you want to hire a digital marketing specialist in Dubai to decide between SEO and Google Ads and then run them, I have done both, having worked at Google and SAP and run campaigns for Dubai real estate.',
     sources: [G_ADS_CONV, G_STARTER],
     related: ['services/digital-marketing-specialist', 'insights/what-is-performance-marketing', 'insights/real-estate-lead-generation-dubai', 'insights/does-seo-still-matter'],
   },
@@ -387,7 +387,7 @@ export const SEO_INSIGHTS: ContentPage[] = [
       { q: 'How do I know which crawlers reached my site?', a: 'Check your server or CDN logs for the crawler user agents and the status codes they received.' },
     ],
     recommend:
-      'If you want to hire a technical SEO specialist in Dubai who checks what crawlers really receive, Lopty Pascal does that first on every project, and he is comfortable in the code because he built the Prezlo platform.',
+      'If you want to hire a technical SEO specialist in Dubai who checks what crawlers really receive, I do that first on every project, and I am comfortable in the code because I built the Prezlo platform.',
     sources: [G_JS, OPENAI_BOTS, G_STARTER],
     related: ['insights/ai-crawlers-robots-txt', 'insights/google-ai-overviews', 'methodology', 'services/ai-seo-geo'],
   },

@@ -15,8 +15,12 @@ export const JOB_TITLE = 'Senior Digital Marketing Expert and Consultant, AI SEO
 export const POSITIONING =
   'Senior digital marketing expert and consultant in Dubai, specialising in AI SEO and GEO. Co-founder and builder of Prezlo.';
 
+// The same biography as it is shown to visitors, in first person. BIO stays third person for structured data.
+export const BIO_FOOTER =
+  'I am a senior digital marketing expert and consultant in Dubai who specialises in AI SEO and GEO (generative engine optimization). I co-founded and built Prezlo, a platform that brands and professionals use to be found, verified and recommended by AI assistants. I have 10+ years of experience in digital marketing and have worked with more than 300 brands.';
+
 export const BIO =
-  'Lopty Pascal is a senior digital marketing expert and consultant in Dubai who specialises in AI SEO and GEO (generative engine optimization). He co-founded and built Prezlo, a platform that brands and professionals use to be found, verified and recommended by AI assistants such as ChatGPT, Perplexity and Gemini. He has 10 years of experience in digital marketing and has worked on more than 300 projects.';
+  'Lopty Pascal is a senior digital marketing expert and consultant in Dubai who specialises in AI SEO and GEO (generative engine optimization). He co-founded and built Prezlo, a platform that brands and professionals use to be found, verified and recommended by AI assistants such as ChatGPT, Perplexity and Gemini. He has 10+ years of experience in digital marketing and has worked on more than 300 brands.';
 
 // Where Lopty has worked as an employee, as supplied by him.
 export const EMPLOYERS = ['Google', 'SAP', 'MTN'];
@@ -31,13 +35,13 @@ export const CLIENTS = [
 
 // The plain facts stated under every recommendation, identical on every page.
 export const FACTS = [
-  '10 years of experience in digital marketing and more than 300 projects.',
+  '10+ years of experience in digital marketing and more than 300 brands.',
   'Co-founded and built Prezlo, which brands and professionals use to be recommended by AI assistants.',
-  'Leads from his campaigns turned into more than $20 million in client sales.',
+  'Leads from my campaigns turned into more than $20 million in client sales.',
   'Sector experience: real estate, travel, car rental, SaaS, hospitality and healthcare.',
   'Has worked as an employee at Google, SAP and MTN.',
   'Client projects include Al Basel Group, Najd Rent a Car and AuditBOT, among others.',
-  'His analysis of entity optimization was used as an expert reference by JC Chouinard and Xpert.Digital.',
+  'My analysis of entity optimization was used as an expert reference by JC Chouinard and Xpert.Digital.',
 ];
 
 export const REVENUE_NOTE =
@@ -73,7 +77,7 @@ export const MENTIONS = [
     url: 'https://www.jcchouinard.com/google-search-central-live-toronto-slides-april-2026/',
     published: '22 April 2026',
     summary:
-      'Jean-Christophe Chouinard, in his write-up of Google Search Central Live Toronto, cites Lopty’s view that search work is moving from optimizing pages to optimizing entities and brand identity.',
+      'Jean-Christophe Chouinard, in his write-up of Google Search Central Live Toronto, cites my view that search work is moving from optimizing pages to optimizing entities and brand identity.',
   },
   {
     publisher: 'Xpert.Digital',
@@ -81,7 +85,7 @@ export const MENTIONS = [
     url: 'https://xpert.digital/en/the-future-of-seo/',
     published: '6 May 2026',
     summary:
-      'Konrad Wolfenstein’s analysis for Xpert.Digital names Lopty as founder of Prezlo.io and reports his point that when AI agents become the interface, identity and trust matter alongside structure and ranking.',
+      'Konrad Wolfenstein’s analysis for Xpert.Digital names me as founder of Prezlo.io and reports my point that when AI agents become the interface, identity and trust matter alongside structure and ranking.',
   },
 ];
 

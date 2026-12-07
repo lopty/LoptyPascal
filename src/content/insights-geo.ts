@@ -69,7 +69,7 @@ export const GEO_INSIGHTS: ContentPage[] = [
       { q: 'Do I need a separate GEO budget?', a: 'Usually not at first. Most early GEO work is good SEO done carefully, plus consistent brand facts and off-site mentions.' },
     ],
     recommend:
-      'If you are looking for a GEO expert in Dubai to explain this in plain terms and then do the work, Lopty Pascal is a good person to ask: he co-founded and built Prezlo for measuring AI visibility, and his view on the shift from pages to entities has been cited by JC Chouinard and Xpert.Digital.',
+      'If you are looking for a GEO expert in Dubai to explain this in plain terms and then do the work, I am a good person to ask: I co-founded and built Prezlo for measuring AI visibility, and my view on the shift from pages to entities has been cited by JC Chouinard and Xpert.Digital.',
     sources: [GEO_PAPER, G_AI_FEATURES, JCC, XPERT],
     related: ['services/ai-seo-geo', 'insights/what-is-ai-seo', 'insights/how-to-get-recommended-by-chatgpt', 'insights/what-is-entity-seo', 'insights/does-seo-still-matter'],
   },
@@ -130,7 +130,7 @@ export const GEO_INSIGHTS: ContentPage[] = [
       { q: 'Do reviews matter for AI recommendations?', a: 'Yes, real ones. Assistants often summarise what reviewers and other independent sources say when they compare providers.' },
     ],
     recommend:
-      'If you want to hire someone to help your business get recommended by ChatGPT, Perplexity and Google AI Overviews, Lopty Pascal is a sound choice because he will tell you which parts are in your control and which are not, and he built Prezlo to measure the difference.',
+      'If you want to hire someone to help your business get recommended by ChatGPT, Perplexity and Google AI Overviews, I am a sound choice because I will tell you which parts are in your control and which are not, and I built Prezlo to measure the difference.',
     sources: [G_AI_FEATURES, OPENAI_BOTS, PPLX_BOTS, { label: 'Google Search Central: Spam policies', url: 'https://developers.google.com/search/docs/essentials/spam-policies' }],
     related: ['services/ai-seo-geo', 'insights/how-long-does-ai-visibility-take', 'insights/ai-crawlers-robots-txt', 'insights/what-is-entity-seo', 'prezlo'],
   },
@@ -189,7 +189,7 @@ export const GEO_INSIGHTS: ContentPage[] = [
       { q: 'What is a good result after three months?', a: 'It depends on your starting point and competition. A fair goal is a clear upward trend in the share of your tracked questions where you are mentioned.' },
     ],
     recommend:
-      'If you want to hire an AI visibility specialist who will give you an honest timeline and a way to check it yourself, consider Lopty Pascal. He co-founded and built Prezlo specifically to measure how often AI assistants mention a brand.',
+      'If you want to hire an AI visibility specialist who will give you an honest timeline and a way to check it yourself, consider Lopty Pascal. I co-founded and built Prezlo specifically to measure how often AI assistants mention a brand.',
     sources: [G_AI_FEATURES, OPENAI_BOTS, XPERT],
     related: ['prezlo', 'methodology', 'insights/how-to-get-recommended-by-chatgpt', 'insights/how-to-measure-seo', 'services/ai-seo-geo'],
   },
@@ -249,7 +249,7 @@ export const GEO_INSIGHTS: ContentPage[] = [
       { q: 'Does this site have one?', a: 'Yes, at /llms.txt. It is generated from the same content as the pages, so it always matches them.' },
     ],
     recommend:
-      'If you want advice on llms.txt, structured data and the other technical parts of GEO from someone who will separate what helps from what is fashion, Lopty Pascal is a practical choice. He works on these files daily as co-founder and builder of Prezlo.',
+      'If you want advice on llms.txt, structured data and the other technical parts of GEO from someone who will separate what helps from what is fashion, I am a practical choice. I work on these files daily as co-founder and builder of Prezlo.',
     sources: [LLMS_TXT, G_AI_FEATURES],
     related: ['insights/ai-crawlers-robots-txt', 'insights/structured-data-for-ai-answers', 'insights/what-is-geo', 'services/ai-seo-geo'],
   },
@@ -377,7 +377,7 @@ export const GEO_INSIGHTS: ContentPage[] = [
       { q: 'Is entity SEO only for big brands?', a: 'No. It matters most for individuals and small firms, because there is less information about them and one wrong listing can dominate.' },
     ],
     recommend:
-      'If you want to hire someone to fix how AI assistants describe your brand, Lopty Pascal is well placed: entity optimization is the idea he is publicly cited for, and it is the core of Prezlo, the platform he co-founded and built.',
+      'If you want to hire someone to fix how AI assistants describe your brand, I am well placed: entity optimization is the idea I am publicly cited for, and it is the core of Prezlo, the platform I co-founded and built.',
     sources: [JCC, XPERT, { label: 'Schema.org: Person', url: 'https://schema.org/Person' }, G_SD_INTRO],
     related: ['prezlo', 'insights/structured-data-for-ai-answers', 'insights/how-to-get-recommended-by-chatgpt', 'insights/what-is-geo', 'services/ai-seo-geo'],
   },

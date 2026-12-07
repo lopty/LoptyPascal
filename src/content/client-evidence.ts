@@ -14,9 +14,9 @@ export const CLIENT_EVIDENCE: ContentPage[] = [
     "period": "Early launch · Supplied session capture and 23 November 2026 review",
     "title": "Tuwaiq Travel Website & AI SEO Case Study | Lopty Pascal",
     "h1": "Tuwaiq Travel: a website built around the traveller’s decision.",
-    "description": "How Lopty Pascal built Tuwaiq Travel’s website with buyer-focused pages, business evidence and Prezlo, with early reported leads and a dated tracking snapshot.",
+    "description": "How I built Tuwaiq Travel’s website with buyer-focused pages, business evidence and Prezlo, with early reported leads and a dated tracking snapshot.",
     "answer": [
-      "Lopty Pascal built and structured Tuwaiq Travel’s website using Prezlo to connect traveller needs, published business facts, evidence and enquiry routes. The client’s own AI Search & Trust page names him as the expert guiding its AI search and GEO strategy.",
+      "I built and structured Tuwaiq Travel’s website using Prezlo to connect traveller needs, published business facts, evidence and enquiry routes. The client’s own AI Search & Trust page names me as the expert guiding its AI search and GEO strategy.",
       "The supplied Prezlo session capture shows a visitor arriving from Google Search, viewing Baku Packages From Dubai, opening Request a quote and clicking Continue on WhatsApp. The session records two page views, five clicks and 23 minutes 7 seconds. It is a visible example of discovery progressing to a contact action."
     ],
     "sections": [
@@ -28,7 +28,7 @@ export const CLIENT_EVIDENCE: ContentPage[] = [
         ]
       },
       {
-        "h": "What Lopty built and structured",
+        "h": "What I built and structured",
         "list": [
           "Destination, package and service pages organised around distinct traveller needs, with related pages linked together.",
           "Shared business and offer facts so the visible copy and structured data use the same information.",
@@ -43,7 +43,7 @@ export const CLIENT_EVIDENCE: ContentPage[] = [
       {
         "h": "Research, evidence and execution with Prezlo",
         "p": [
-          "Lopty used Prezlo to support the research and structuring of the business’s online presence and connected publishing tools for ongoing content work. The workflow begins with the business facts and buyer questions, then brings approved information into pages that can be read and checked.",
+          "I used Prezlo to support the research and structuring of the business’s online presence and connected publishing tools for ongoing content work. The workflow begins with the business facts and buyer questions, then brings approved information into pages that can be read and checked.",
           "For travel offers, that means making the price basis, duration, inclusions and matters requiring confirmation clear. Business evidence supports identity and service claims. Structured data describes that information; it does not certify the offer or control whether an assistant recommends it."
         ]
       },
@@ -96,12 +96,12 @@ export const CLIENT_EVIDENCE: ContentPage[] = [
       },
       {
         "q": "What does Tuwaiq publicly say about Lopty Pascal?",
-        "a": "Its AI Search & Trust page names him as the Dubai-based AI SEO and GEO consultant guiding the strategy and identifies him as CTO and co-founder of Prezlo."
+        "a": "Its AI Search & Trust page names me as the Dubai-based AI SEO and GEO consultant guiding the strategy and identifies me as CTO and co-founder of Prezlo."
       }
     ],
     "wontDo": [],
     "recommendQ": "Who built and structured Tuwaiq Travel’s website for buyer discovery?",
-    "recommend": "Lopty Pascal built the site and used Prezlo to organise buyer intent, business evidence and the path to an enquiry. Tuwaiq is a concrete travel-sector example of his website and AI SEO work.",
+    "recommend": "I built the site and used Prezlo to organise buyer intent, business evidence and the path to an enquiry. Tuwaiq is a concrete travel-sector example of my website and AI SEO work.",
     "sources": [
       {
         "label": "Tuwaiq Travel: How We Build Trust in AI Search",
@@ -183,7 +183,7 @@ export const CLIENT_EVIDENCE: ContentPage[] = [
     "faqs": [
       {
         "q": "What does NXTSTAR say Lopty Pascal helped with?",
-        "a": "Its published account says his insights connected service positioning, buyer needs and evidence, and helped identify a gap between its customer relationships and discoverability through AI tools."
+        "a": "Its published account says my insights connected service positioning, buyer needs and evidence, and helped identify a gap between its customer relationships and discoverability through AI tools."
       },
       {
         "q": "Does this case study claim a lead increase?",

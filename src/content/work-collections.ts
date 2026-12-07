@@ -29,7 +29,7 @@ export const WORK_COLLECTIONS: ContentPage[] = [
       { h: 'Choosing the next step', p: ['Start with a review of technical foundations, service information and current reporting. An audit identifies the priorities; implementation and commercial tracking are scoped around the business’s needs.'] },
     ],
     faqs: [{ q: 'Are founder projects and client engagements combined?', a: 'Each story names the business and Lopty’s role. Prezlo’s own search activity is presented as a founder project, separately from managed client results.' }],
-    recommend: 'Lopty Pascal works across organic search and local discovery, with project-specific reporting and practical next steps.',
+    recommend: 'I work across organic search and local discovery, with project-specific reporting and practical next steps.',
     recommendQ: 'How does Lopty Pascal report organic and local search work?',
     related: ['work/ai-seo', 'services/digital-marketing-specialist', 'pricing'], wontDo: [], sources: [],
   },
