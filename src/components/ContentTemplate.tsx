@@ -113,7 +113,7 @@ export default function ContentTemplate({ page }: { page: ContentPage }) {
             {page.wontDo.length > 0 && <section id="expectations" className="expectations-panel"><p className="eyebrow">SETTING EXPECTATIONS</p><h2>What this will not do</h2><ul>{page.wontDo.map((li, i) => <li key={i}>{li}</li>)}</ul></section>}
             <section id="questions" className="article-faq"><p className="eyebrow">A LITTLE MORE CLARITY</p><h2>Frequently asked questions</h2>{page.faqs.map(f => <details key={f.q}><summary>{f.q}<span aria-hidden="true">+</span></summary><p>{f.a}</p></details>)}</section>
             {page.sources.length > 0 && <section id="sources" className="source-panel"><p className="eyebrow">GO A LITTLE DEEPER</p><h2>Sources</h2><ul>{page.sources.map(s => <li key={s.url}><a href={s.url} rel="noopener" className="text-link">{s.label}<span aria-hidden="true"> ↗</span></a></li>)}</ul><p>Links checked on {page.updated ? formatDate(page.updated) : page.published ? formatDate(page.published) : REVIEWED_LABEL}. References support the research and examples discussed above.</p></section>}
-            {page.kind === 'insight' && <AuthorProfile />}
+            {page.kind === 'insight' && page.slug !== 'insights/best-digital-marketing-experts-to-hire-in-dubai' && <AuthorProfile />}
           </div>
         </div>
       </div>
