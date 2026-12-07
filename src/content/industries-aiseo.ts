@@ -25,14 +25,15 @@ export const AISEO_INDUSTRIES: ContentPage[] = [
     slug: `${HUB}/real-estate`,
     kind: 'industry',
     navLabel: 'Real estate',
-    title: 'AI SEO and GEO in Dubai for Real Estate | Lopty Pascal',
+    title: 'Real Estate SEO in Dubai: SEO & GEO for Brokers | Lopty Pascal',
     description: 'How Lopty Pascal approaches AI SEO and GEO for Dubai real estate brokers and developers: what buyers ask AI, where the answers come from and how to be named.',
-    h1: 'AI SEO and GEO in Dubai for real estate',
+    h1: 'Real estate SEO and GEO in Dubai',
     answer: [
       'When an investor asks an AI assistant which broker or developer to consider in Dubai, the answer is built from portals, reviews, news and whatever the assistant can verify about each firm. AI SEO and GEO for real estate is the work of making your firm one of the names it can verify and has reason to mention.',
       'I have worked on real estate marketing in Dubai, and this is where I now see buyer behaviour changing fastest.',
     ],
     sections: [
+      { h: 'Real estate SEO in Dubai: the pages that matter', p: ['Property searches are specific: a community, a unit type, a payment plan, a visa question. Real estate SEO means giving each decision that matters its own accurate page, with current listings, a named agent, the advertising permit where one applies and an easy way to ask. It is also the base that AI answers draw on.'], list: ['Community and developer pages with facts that are kept current.', 'Buyer guides for costs, process and rental yield questions, with sources.', 'Agent profiles and reviews that show who a buyer will deal with.', 'Clean handling of sold and expired listings so search engines do not keep dead pages.'] },
       { h: "Make an agency shortlist practical", p: ["An overseas buyer comparing brokerages needs to see which communities and transaction types the team handles. Put checkable team and service evidence beside a shortlist request. The [AD Residences case study](/work/ad-residences-ai-seo) illustrates UAE property discovery in Abu Dhabi. For brokerage campaigns and lead qualification in Dubai, see [real estate digital marketing](/digital-marketing-dubai/real-estate)."] },
       {
         h: 'What property buyers ask AI',

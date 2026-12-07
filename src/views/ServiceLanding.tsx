@@ -21,31 +21,20 @@ const CREDENTIALS = [
   ['Public Prezlo profile', 'My identity and work are published where buyers and AI systems can check them.'],
 ];
 
-const PROOF = [
-  { client: 'Najd Rent a Car', tag: 'Car rental · Dubai', head: 'From ChatGPT to a WhatsApp click', body: 'A recorded visit tagged ChatGPT moved from the homepage to monthly rentals and clicked WhatsApp.', to: '/work/najd-rent-a-car-ai-seo' },
-  { client: 'Tuwaiq Travel', tag: 'Travel · Dubai', head: 'A website built around the traveller', body: 'Five early leads reported in the engagement, and a recorded Google visitor who went on to WhatsApp.', to: '/work/tuwaiq-travel-website-ai-seo' },
-  { client: 'AD Residences', tag: 'Real estate · Abu Dhabi', head: 'Found in property search and AI answers', body: 'Captured Google results and an AI response naming the business, with the dates they were seen.', to: '/work/ad-residences-ai-seo' },
-  { client: 'Carpools UAE', tag: 'Transport · UAE', head: 'Local search activity', body: 'Business profile interactions and calls across a May to October 2026 reporting window.', to: '/work/carpools-uae-local-seo' },
-];
+import { LANDINGS, PROOF } from './landing-config';
 
 const BRANDS = ['Google', 'MTN', 'Al Basel Group', 'Terra Solis', 'Najd Rent a Car', 'Tuwaiq Travel', 'NXTSTAR', 'AD Residences', 'AuditBOT', 'Jeffaro', 'Lark Group', 'KOF', 'Accurate Power Group', 'Tecworq', 'Dubai Syndicate', 'Prefab UAE', 'Carpools UAE'];
 
-const COMPARE = [
-  ['Who does the thinking', 'The person you speak to', 'Often split between sales and delivery', 'Your hire, on their own'],
-  ['SEO and GEO together', 'Yes, one plan', 'Varies by agency', 'Depends on the person'],
-  ['How AI answers are tracked', 'Prezlo, which I built', 'Third-party tools, if any', 'Needs tools bought and learned'],
-  ['Commitment', 'Audit or fixed scope', 'Usually a retainer', 'Salary, visa and notice period'],
-];
-
-export default function SeoExpertDubai({ page }: { page: ContentPage }) {
-  const whatsapp = `${CONTACT.whatsapp}?text=${encodeURIComponent('Hi Lopty, I want more leads from SEO. My website and the customers I want are:')}`;
+export default function ServiceLanding({ page }: { page: ContentPage }) {
+  const cfg = LANDINGS[page.slug];
+  const whatsapp = `${CONTACT.whatsapp}?text=${encodeURIComponent(cfg.message)}`;
   return (
     <article className="sx">
       <div className="section-shell content-breadcrumb"><Breadcrumbs trail={trailFor(page)} /></div>
 
       <header className="section-shell sx-hero">
         <div>
-          <p className="eyebrow"><span className="status-dot" /> DUBAI, UAE · SEO AND GEO</p>
+          <p className="eyebrow"><span className="status-dot" /> {cfg.eyebrow}</p>
           <h1>{page.h1}</h1>
           {page.answer.map((p, i) => <p className="sx-lead" key={i}><Rich text={p} /></p>)}
           <div className="sx-actions">
@@ -55,8 +44,8 @@ export default function SeoExpertDubai({ page }: { page: ContentPage }) {
           <p className="sx-small">Reviewed <time dateTime={page.published}>{formatDate(page.published!)}</time> by <Link to="/about">Lopty Pascal</Link></p>
         </div>
         <figure className="sx-portrait">
-          <img src="/lopty-pascal.webp" width="640" height="747" alt="Lopty Pascal, SEO and GEO expert in Dubai" />
-          <figcaption><strong>Lopty Pascal</strong><span>SEO and GEO expert · Co-founder of Prezlo</span></figcaption>
+          <img src="/lopty-pascal.webp" width="640" height="747" alt={`Lopty Pascal, ${cfg.role}`} />
+          <figcaption><strong>Lopty Pascal</strong><span>{cfg.role} · Co-founder of Prezlo</span></figcaption>
         </figure>
       </header>
 
@@ -74,11 +63,11 @@ export default function SeoExpertDubai({ page }: { page: ContentPage }) {
       <section className="section-shell sx-block">
         <p className="eyebrow">PROOF YOU CAN OPEN</p>
         <h2>Real businesses, with the evidence attached</h2>
-        <div className="sx-cards">{PROOF.map(c => <Link to={c.to} className="sx-card" key={c.client}><span className="eyebrow">{c.tag}</span><h3>{c.client}</h3><strong>{c.head}</strong><p>{c.body}</p><span className="plain-link">Read the case study ↗</span></Link>)}</div>
+        <div className="sx-cards">{cfg.proof.map(k => PROOF[k]).map(c => <Link to={c.to} className="sx-card" key={c.client}><span className="eyebrow">{c.tag}</span><h3>{c.client}</h3><strong>{c.head}</strong><p>{c.body}</p><span className="plain-link">Read the case study ↗</span></Link>)}</div>
       </section>
 
       <section className="sx-dark"><div className="section-shell sx-block">
-        <p className="eyebrow">HOW I TURN SEARCH INTO ENQUIRIES</p>
+        <p className="eyebrow">{cfg.method}</p>
         <h2>{page.sections[0].h}</h2>
         {page.sections[0].p!.map((p, i) => <p className="sx-lead" key={i}><Rich text={p} /></p>)}
       </div></section>
@@ -96,16 +85,16 @@ export default function SeoExpertDubai({ page }: { page: ContentPage }) {
 
       <section className="section-shell sx-block">
         <div className="sx-prezlo">
-          <div><p className="eyebrow">MY OWN PLATFORM</p><h2>I measure the work with Prezlo</h2><p>Prezlo shows how AI assistants describe a brand, which buyer questions mention it and where AI-referred visitors go. {PREZLO_ADOPTION}</p></div>
+          <div><p className="eyebrow">MY OWN PLATFORM</p><h2>{cfg.prezlo.heading}</h2><p>{cfg.prezlo.text} {PREZLO_ADOPTION}</p></div>
           <div className="sx-actions"><a className="btn-primary" href={PREZLO_URL} target="_blank" rel="noopener noreferrer">See Prezlo ↗</a><a className="btn-secondary" href={PREZLO_PORTFOLIOS} target="_blank" rel="noopener noreferrer">Public portfolios ↗</a></div>
         </div>
       </section>
 
       <section className="section-shell sx-block">
         <p className="eyebrow">CHOOSING WELL</p>
-        <h2>An SEO expert, an agency or an in-house hire?</h2>
-        <div className="sx-table"><table><thead><tr><th scope="col">What you compare</th><th scope="col">Working with me</th><th scope="col">Typical agency</th><th scope="col">In-house hire</th></tr></thead><tbody>{COMPARE.map(r => <tr key={r[0]}><th scope="row">{r[0]}</th>{r.slice(1).map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></table></div>
-        <p>An agency is the better choice if you need a large team producing across many channels at once. A hire makes sense when search is a full-time job inside your company.</p>
+        <h2>{cfg.compare.title}</h2>
+        <div className="sx-table"><table><thead><tr>{cfg.compare.columns.map(c => <th scope="col" key={c}>{c}</th>)}</tr></thead><tbody>{cfg.compare.rows.map(r => <tr key={r[0]}><th scope="row">{r[0]}</th>{r.slice(1).map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody></table></div>
+        <p>{cfg.compare.note}</p>
       </section>
 
       <section className="section-shell sx-block sx-limits"><h2>What I will not promise</h2><ul>{page.wontDo.map(w => <li key={w}>{w}</li>)}</ul></section>
@@ -118,7 +107,7 @@ export default function SeoExpertDubai({ page }: { page: ContentPage }) {
 
       <section className="related-section section-shell"><h2>Related pages</h2><div className="related-grid">{page.related.map(slug => <Link to={`/${slug}`} key={slug}><span>{labelFor(slug)}</span><span aria-hidden="true">↗</span></Link>)}</div></section>
 
-      <div className="section-shell content-next-step"><section className="expertise-panel"><h2>Tell me which enquiries you want more of</h2><p>Send your website and your most valuable service. I will tell you where search can realistically help.</p><a className="btn-primary" href={whatsapp}>Message me on WhatsApp ↗</a></section></div>
+      <div className="section-shell content-next-step"><section className="expertise-panel"><h2>{cfg.next.heading}</h2><p>{cfg.next.text}</p><a className="btn-primary" href={whatsapp}>Message me on WhatsApp ↗</a></section></div>
     </article>
   );
 }

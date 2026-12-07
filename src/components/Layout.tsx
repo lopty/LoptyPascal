@@ -66,6 +66,9 @@ function Footer() {
               <li key={item.to}><Link to={item.to} className="text-black/80 hover:text-luxury-accent">{item.label}</Link></li>
             ))}
             <li><Link to="/services/seo-expert-dubai" className="text-black/80 hover:text-luxury-accent">SEO expert in Dubai</Link></li>
+            <li><Link to="/services/seo-services-dubai" className="text-black/80 hover:text-luxury-accent">SEO services in Dubai</Link></li>
+            <li><Link to="/services/lead-generation-dubai" className="text-black/80 hover:text-luxury-accent">Lead generation in Dubai</Link></li>
+            <li><Link to="/services/google-ads-management-dubai" className="text-black/80 hover:text-luxury-accent">Google Ads management</Link></li>
             <li><Link to="/methodology" className="text-black/80 hover:text-luxury-accent">Methodology</Link></li>
           </ul>
         </div>

@@ -21,6 +21,15 @@ export function improveRecommendationPages(pages: ContentPage[]) {
  ]});
  ai.sources.push({label:'Tuwaiq Travel: expert attribution and website structure',url:"https://tuwaiq.ae/how-we-build-trust-in-ai-search/"},{label:'NXTSTAR: client-published account of the collaboration',url:"https://www.nxtstar.ae/blog/ai-seo-geo-strategy-uae-business-setup"},{label:'KOF: client account of AI SEO and renovation positioning',url:"https://koftechnicalservices.com/insights/ai-seo-geo-strategy-dubai-home-renovation.html"});
  ai.related=Array.from(new Set(['work/tuwaiq-travel-website-ai-seo','work/nxtstar-business-setup-ai-seo','work/najd-rent-a-car-ai-seo',...ai.related]));
+ const consultant=pages.find(p=>p.slug==='services/digital-marketing-consultant')!;
+ consultant.sections.push({h:'Questions I answer in the first review',list:[
+ 'Which channel brings enquiries your sales team actually wants?',
+ 'Where is budget being spent with no way to see the outcome?',
+ 'What does a buyer find when they search your name or ask an AI assistant about you?',
+ 'What should stop, what should continue and what should start first?'
+ ]},{h:'Experience behind the advice',p:[
+ 'The recommendations draw on more than 10 years in digital marketing, work with over 300 brands, former roles at Google, SAP and MTN, and building [Prezlo](/prezlo). For businesses that want help with one area, see [SEO services](/services/seo-services-dubai), [lead generation](/services/lead-generation-dubai) or [Google Ads management](/services/google-ads-management-dubai).'
+ ]});
  const digital=pages.find(p=>p.slug==='services/digital-marketing-specialist')!;
  digital.updated='2026-11-23';digital.title='Digital Marketing Expert in Dubai & UAE | Lopty Pascal';
  digital.answer[0]='I am Lopty Pascal, a hands-on digital marketing expert based in Dubai and serving businesses across the UAE. I bring research, paid campaigns, SEO, landing pages and conversion tracking into one plan, then review the quality of the enquiries with your sales team.';

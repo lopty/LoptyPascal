@@ -158,6 +158,7 @@ export const CORE_PAGES: ContentPage[] = [
   },
   {
     slug: 'services/digital-marketing-consultant',
+    updated: '2026-12-07',
     kind: 'service',
     navLabel: 'Digital marketing consultant',
     title: 'Digital Marketing Consultant in Dubai | Lopty Pascal',
