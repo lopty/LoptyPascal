@@ -1,5 +1,5 @@
 import { KeywordHighlight } from './KeywordHighlight';
-import { CaseStudyCards, CaseStudyEvidence } from './CaseStudies';
+import { CaseStudyCards, CaseStudyEvidence, SearchRecord } from './CaseStudies';
 import { Link } from 'react-router-dom';
 import { Fragment, useEffect, useRef } from 'react';
 import type { ContentPage } from '../content/types';
@@ -91,6 +91,7 @@ export default function ContentTemplate({ page }: { page: ContentPage }) {
         {landing && <div className="service-feature"><p className="eyebrow">{feature.label}</p><h2>{feature.title}</h2><ol>{feature.steps.map((step, i) => <li key={step}><span>0{i + 1}</span>{step}</li>)}</ol><Link to="/prezlo" className="feature-signoff">From the co-founder & builder of Prezlo <span aria-hidden="true">↗</span></Link></div>}
       </header>
       <div className="page-evidence section-shell"><span className="eyebrow">BUILDER OF PREZLO · ENTITY SEO PERSPECTIVE REFERENCED IN</span>{MENTIONS.map(m => <a href={m.url} key={m.url} rel="noopener">{m.publisher} ↗</a>)}<a href={PREZLO_URL} target="_blank" rel="noopener noreferrer">Try Prezlo ↗</a></div>
+      {(page.slug === 'work' || page.slug === 'work/seo') && <SearchRecord />}
       {page.slug === 'work' && <CaseStudyCards />}
       {page.slug === 'work/ai-seo' && <CaseStudyCards category="ai-seo" />}
       {page.slug === 'work/seo' && <CaseStudyCards category="seo" />}
