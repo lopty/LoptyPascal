@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useRevealMotion } from './useRevealMotion';
+import { BookingPrompt, CalendarIcon } from './BookingPrompt';
 import { BIO, CONTACT, NAME, NAV, PROFILES } from '../site';
 
 // Renders [label](/path) and [label](https://...) inside copy as real links.
@@ -28,7 +29,7 @@ function Header() {
     <header className="site-header">
       <div className="header-inner">
         <Link to="/" className="brand" onClick={() => setMenuOpen(false)}>
-          lopty<span className="text-luxury-accent">.</span><span className="brand-caption">PASCAL</span>
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M2 11 11 3v10l-9 8V11Zm11-8 9-1v11l-9 8V3Z" /></svg><span>Lopty Pascal</span>
         </Link>
         <button type="button" className="menu-toggle" aria-expanded={menuOpen} aria-controls="main-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? 'Close ×' : 'Menu ☰'}</button>
         <nav id="main-nav" aria-label="Main" className={`main-nav ${menuOpen ? 'is-open' : ''}`}>
@@ -44,8 +45,9 @@ function Header() {
               {item.label}
             </NavLink>
           ))}
+          <div className="nav-booking-actions"><a href={CONTACT.whatsapp} className="btn-primary" onClick={() => setMenuOpen(false)}><img src="/platforms/whatsapp.svg" width="18" height="18" alt="WhatsApp brand logo" aria-hidden="true" />WhatsApp</a><a href={CONTACT.calendly} className="btn-secondary" rel="noopener" onClick={() => setMenuOpen(false)}><CalendarIcon />Book meeting</a></div>
         </nav>
-        <a href={CONTACT.whatsapp} className="header-cta">WhatsApp <span aria-hidden="true">↗</span></a>
+        <div className="header-actions"><a href={CONTACT.whatsapp} className="header-cta"><img src="/platforms/whatsapp.svg" width="18" height="18" alt="WhatsApp brand logo" aria-hidden="true" />WhatsApp</a><a href={CONTACT.calendly} className="header-meeting" rel="noopener"><CalendarIcon />Book meeting</a></div>
       </div>
     </header>
   );
@@ -101,10 +103,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <Header />
       <main id="main" className="flex-1">{children}</main>
       <Footer />
-      <a href={CONTACT.whatsapp} className="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with Lopty on WhatsApp">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.6A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8.2 7.5c-.9.8-.7 2.7 1.4 4.9 2.2 2.2 4 2.6 5 1.7l1-1.1-2.4-1.2-.9.8a7.6 7.6 0 0 1-2.9-2.9l.7-.9-1-2.1-.9.8Z"/></svg>
-        <span>Chat on WhatsApp</span>
-      </a>
+      <BookingPrompt />
     </div>
   );
 }

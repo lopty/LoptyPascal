@@ -1,3 +1,4 @@
+import { KeywordHighlight } from '../components/KeywordHighlight';
 import { Link } from 'react-router-dom';
 import type { ContentPage } from '../content/types';
 import { Breadcrumbs, Rich } from '../components/Layout';
@@ -35,12 +36,8 @@ export default function ServiceLanding({ page }: { page: ContentPage }) {
       <header className="section-shell sx-hero">
         <div>
           <p className="eyebrow"><span className="status-dot" /> {cfg.eyebrow}</p>
-          <h1>{page.h1}</h1>
+          <h1><KeywordHighlight text={page.h1} phrase={page.kind === 'service' ? page.navLabel : undefined} /></h1>
           {page.answer.map((p, i) => <p className="sx-lead" key={i}><Rich text={p} /></p>)}
-          <div className="sx-actions">
-            <a className="btn-primary" href={whatsapp}>Message me on WhatsApp <span aria-hidden="true">↗</span></a>
-            <a className="btn-secondary" href={CONTACT.calendly} rel="noopener">Book a 30 minute call ↗</a>
-          </div>
           <p className="sx-small">Reviewed <time dateTime={page.published}>{formatDate(page.published!)}</time> by <Link to="/about">Lopty Pascal</Link></p>
         </div>
         <figure className="sx-portrait">
@@ -68,12 +65,12 @@ export default function ServiceLanding({ page }: { page: ContentPage }) {
 
       <section className="sx-dark"><div className="section-shell sx-block">
         <p className="eyebrow">{cfg.method}</p>
-        <h2>{page.sections[0].h}</h2>
+        <h2><KeywordHighlight text={page.sections[0].h} /></h2>
         {page.sections[0].p!.map((p, i) => <p className="sx-lead" key={i}><Rich text={p} /></p>)}
       </div></section>
 
       <section className="section-shell sx-block">
-        <ol className="sx-steps">{page.sections.slice(1).map((s, i) => <li key={s.h}><span>{String(i + 1).padStart(2, '0')}</span><div><h2>{s.h}</h2>{s.p?.map((p, j) => <p key={j}><Rich text={p} /></p>)}{s.list && <ul>{s.list.map(l => <li key={l}><Rich text={l} /></li>)}</ul>}</div></li>)}</ol>
+        <ol className="sx-steps">{page.sections.slice(1).map((s, i) => <li key={s.h}><span>{String(i + 1).padStart(2, '0')}</span><div><h2><KeywordHighlight text={s.h} /></h2>{s.p?.map((p, j) => <p key={j}><Rich text={p} /></p>)}{s.list && <ul>{s.list.map(l => <li key={l}><Rich text={l} /></li>)}</ul>}</div></li>)}</ol>
       </section>
 
       <section className="section-shell sx-block">
