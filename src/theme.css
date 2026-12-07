@@ -837,3 +837,10 @@ html body .home .hero h1.hero-title .br-narrow { display: none; }
 html body .site-tagline { display: flex; align-items: center; gap: 14px; width: 100%; max-width: 1240px; margin: 14px auto 0; padding-inline: 40px; font-size: 16px; font-weight: 300; line-height: 1.5; color: var(--theme-ink); background: none; border: 0; }
 html body .site-tagline::before { content: ''; flex: none; width: 44px; height: 2px; background: var(--theme-accent); }
 @media (max-width: 760px) { html body .site-tagline { padding-inline: 16px; margin-top: 10px; gap: 10px; font-size: 13.5px; } html body .site-tagline::before { width: 28px; } }
+
+/* Prezlo invitation above the footer on every page. */
+html body .prezlo-callout { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: calc(100% - 48px); max-width: 1160px; margin: 56px auto 0; padding: 24px 28px; background: #fff; border: 1px solid var(--theme-line); border-radius: 18px; }
+html body .prezlo-callout strong { display: block; font-size: 19px; line-height: 1.35; color: var(--theme-ink); }
+html body .prezlo-callout span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.6; color: var(--theme-muted); }
+html body .prezlo-callout a { flex: none; }
+@media (max-width: 640px) { html body .prezlo-callout { flex-direction: column; align-items: flex-start; padding: 20px; width: calc(100% - 32px); margin-top: 40px; } }

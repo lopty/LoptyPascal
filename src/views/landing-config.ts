@@ -18,6 +18,46 @@ export interface Landing {
 }
 
 export const LANDINGS: Record<string, Landing> = {
+  'services/ai-seo-geo/buyers-guide': {
+    eyebrow: "AI SEO AND GEO · 2027", role: "AI SEO and GEO expert",
+    message: "Hi Lopty, I am planning AI SEO for 2027. My website is:",
+    method: "PLANNING AI SEARCH FOR 2027", proof: ["najd","ad","tuwaiq","carpools"],
+    prezlo: { heading: "A platform for your team", text: "Prezlo checks how assistants describe you, tracks buyer questions and shows visits that arrive from AI." },
+    compare: { title: "Consultant, platform or both?", columns: ["What you compare","Work with me","Use Prezlo","Both"], rows: [["Best when","You want it planned and led","Your team will do the work","You want direction and a system"],["Tracking","I run it and report","Your team runs it","Shared"],["Writing and fixes","Agreed in scope","Your team, with drafts","Split by agreement"]], note: "Choose by who will do the weekly work. A tool with no owner changes nothing." },
+    next: { heading: "Plan your AI search year", text: "Send your website and the questions your buyers ask. I will show you where you stand." },
+  },
+  'services/seo-services-dubai/buyers-guide': {
+    eyebrow: "SEO SERVICES · 2027", role: "SEO consultant in Dubai",
+    message: "Hi Lopty, I am planning SEO services for 2027. My website is:",
+    method: "BUYING SEO FOR 2027", proof: ["tuwaiq","najd","carpools","ad"],
+    prezlo: { heading: "Run your SEO from one place", text: "Prezlo brings audits, a weekly plan, drafting and visibility tracking together for in-house teams." },
+    compare: { title: "Retainer, fixed scope or in house?", columns: ["What you compare","Monthly retainer","Fixed scope","In-house team"], rows: [["You pay for","Time","Named deliverables","Salaries and tools"],["Easy to judge","Only with clear measures","Yes, at each milestone","Depends on management"],["Suits","Ongoing publishing","Fixes and foundations","Businesses that publish often"]], note: "Whichever you choose, put the pages, owners and measures in writing before the year starts." },
+    next: { heading: "Scope your 2027 SEO", text: "Share your site and priority services and I will suggest a starting scope." },
+  },
+  'services/lead-generation-dubai/buyers-guide': {
+    eyebrow: "LEAD GENERATION · 2027", role: "lead generation consultant",
+    message: "Hi Lopty, I am planning leads in 2027. My website is:",
+    method: "PLANNING LEADS FOR 2027", proof: ["tuwaiq","najd","ad","carpools"],
+    prezlo: { heading: "See what happens after the click", text: "Prezlo records the path an AI referred visitor takes up to the contact action." },
+    compare: { title: "Where should the first budget go?", columns: ["What you compare","Paid search","Organic and AI","Referrals"], rows: [["Speed","Fast","Slower","Unpredictable"],["Control","High while paying","Builds over time","Low"],["Best use","Testing demand","Steady discovery","Closing trust"]], note: "Most businesses need one fast source and one that compounds." },
+    next: { heading: "Describe the lead you want", text: "Tell me your best service and customer, and how enquiries reach you now." },
+  },
+  'services/google-ads-management-dubai/buyers-guide': {
+    eyebrow: "GOOGLE ADS · 2027", role: "Google Ads expert in Dubai",
+    message: "Hi Lopty, I am planning Google Ads in 2027. My website is:",
+    method: "RUNNING ADS WELL IN 2027", proof: ["tuwaiq","najd","ad","carpools"],
+    prezlo: { heading: "Organic visibility beside paid", text: "Prezlo helps a team improve how AI assistants and search describe the business while adverts run." },
+    compare: { title: "Three ways to manage the account", columns: ["What you compare","Consultant","Agency","Yourself"], rows: [["Who changes things","The person you speak to","An account team","You"],["Time from you","Low","Low","High"],["Learning stays","Shared with you","Often with the agency","With you"]], note: "Ask for the search terms report whoever you choose. It shows where the money went." },
+    next: { heading: "Get your account reviewed", text: "Send your website and what the campaigns were meant to achieve." },
+  },
+  'services/digital-marketing-consultant/buyers-guide': {
+    eyebrow: "CONSULTING · 2027", role: "digital marketing consultant",
+    message: "Hi Lopty, I am planning consulting in 2027. My website is:",
+    method: "DECIDING WELL FOR 2027", proof: ["tuwaiq","najd","ad","carpools"],
+    prezlo: { heading: "Keep the plan moving", text: "Prezlo turns priorities into weekly tasks and tracks how the brand appears in AI answers." },
+    compare: { title: "Consultant, agency or new hire?", columns: ["What you compare","Consultant","Agency","New hire"], rows: [["You get","Direction and review","Production","Daily ownership"],["Commitment","Light","Retainer","Salary and visa"],["Best when","Priorities are unclear","Output is the gap","The role is full time"]], note: "Be honest about whether you lack direction or hands, because they are different purchases." },
+    next: { heading: "Review your 2027 plan with me", text: "Bring your current plan or last year’s results and the goal for next year." },
+  },
   'services/seo-expert-dubai': {
     eyebrow: 'DUBAI, UAE · SEO AND GEO', role: 'SEO and GEO expert in Dubai',
     message: 'Hi Lopty, I want more leads from SEO. My website and the customers I want are:',

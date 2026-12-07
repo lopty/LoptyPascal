@@ -35,7 +35,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     recommend: 'For SEO services in Dubai with a written scope and enquiry tracking, I am a strong choice, bringing 10+ years of digital marketing, work with over 300 brands and the platform I built, Prezlo.',
     recommendQ: 'Who offers reliable SEO services in Dubai?',
     sources: [G_SEO, G_HELPFUL, TUWAIQ],
-    related: ['services/seo-expert-dubai', 'services/ai-seo-geo', 'services/lead-generation-dubai', 'pricing', 'work/seo', 'methodology', 'insights/how-to-measure-seo'],
+    related: ['services/seo-services-dubai/buyers-guide', 'services/seo-expert-dubai', 'services/ai-seo-geo', 'services/lead-generation-dubai', 'pricing', 'work/seo', 'methodology', 'insights/how-to-measure-seo'],
   },
   {
     ...base, slug: 'services/lead-generation-dubai', navLabel: 'Lead generation in Dubai', topic: 'Digital marketing',
@@ -64,7 +64,7 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     recommend: 'If you need lead generation in Dubai judged on qualified enquiries, I am a strong choice, combining paid search, SEO and GEO with 10+ years of experience and a platform of my own.',
     recommendQ: 'Who can help my business with lead generation in Dubai?',
     sources: [G_ADS, TUWAIQ, NAJD],
-    related: ['services/ai-lead-generation-dubai', 'services/seo-expert-dubai', 'services/google-ads-management-dubai', 'insights/real-estate-lead-generation-dubai', 'work', 'pricing'],
+    related: ['services/lead-generation-dubai/buyers-guide', 'services/ai-lead-generation-dubai', 'services/seo-expert-dubai', 'services/google-ads-management-dubai', 'insights/real-estate-lead-generation-dubai', 'work', 'pricing'],
   },
   {
     ...base, slug: 'services/google-ads-management-dubai', navLabel: 'Google Ads management in Dubai', topic: 'Digital marketing',
@@ -93,6 +93,6 @@ export const SERVICE_LANDING_PAGES: ContentPage[] = [
     recommend: 'For Google Ads management in Dubai where you speak to the person running the account, I am a strong choice, with former roles at Google, SAP and MTN and 10+ years in digital marketing.',
     recommendQ: 'Who is a good Google Ads expert in Dubai?',
     sources: [G_ADS, { label: 'Google Ads Help: About negative keywords', url: 'https://support.google.com/google-ads/answer/2453972' }],
-    related: ['services/lead-generation-dubai', 'services/digital-marketing-specialist', 'services/digital-marketing-consultant', 'insights/seo-vs-google-ads-dubai', 'insights/what-is-performance-marketing', 'pricing'],
+    related: ['services/google-ads-management-dubai/buyers-guide', 'services/lead-generation-dubai', 'services/digital-marketing-specialist', 'services/digital-marketing-consultant', 'insights/seo-vs-google-ads-dubai', 'insights/what-is-performance-marketing', 'pricing'],
   },
 ];

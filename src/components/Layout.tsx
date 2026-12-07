@@ -2,6 +2,7 @@ import React from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { useRevealMotion } from './useRevealMotion';
 import { BookingPrompt, CalendarIcon } from './BookingPrompt';
+import { PrezloCallout } from './PrezloCallout';
 import { BIO_FOOTER, CONTACT, NAME, NAV, PROFILES } from '../site';
 
 // Renders [label](/path) and [label](https://...) inside copy as real links.
@@ -104,6 +105,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {/* Positioning line on every page: plain text with a short rule, not a pill. */}
       <p className="site-tagline section-shell">#1 AI SEO and GEO Expert in Dubai, UAE</p>
       <main id="main" className="flex-1">{children}</main>
+      <PrezloCallout />
       <Footer />
       <BookingPrompt />
     </div>

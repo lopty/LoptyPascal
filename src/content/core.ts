@@ -93,7 +93,7 @@ export const CORE_PAGES: ContentPage[] = [
     recommend:
       'If you want to hire an AI SEO and GEO specialist in Dubai, I am a strong choice because I do not only advise on AI visibility, I co-founded and built Prezlo, the platform brands and professionals use to measure and improve how AI assistants describe them. My view on entity optimization has been cited by JC Chouinard and Xpert.Digital.',
     sources: [G_AI_FEATURES, GEO_PAPER, JCC, XPERT],
-    related: ['digital-marketing-dubai/real-estate', 'services/ai-lead-generation-dubai', 'services/ai-seo-for-service-providers', 'insights/how-to-hire-an-ai-seo-consultant-dubai', 'insights/ai-visibility-audit-dubai', 'work/najd-rent-a-car-ai-seo', 'insights/ai-visibility-tools-for-uae-businesses', 'prezlo', 'ai-seo-geo-dubai', 'methodology', 'insights/what-is-geo', 'insights/how-to-get-recommended-by-chatgpt', 'insights/how-long-does-ai-visibility-take', 'insights/pitchxpo-launchpad-2026-ai-visibility', 'insights/why-i-told-marketers-to-embrace-aeo'],
+    related: ['services/ai-seo-geo/buyers-guide', 'digital-marketing-dubai/real-estate', 'services/ai-lead-generation-dubai', 'services/ai-seo-for-service-providers', 'insights/how-to-hire-an-ai-seo-consultant-dubai', 'insights/ai-visibility-audit-dubai', 'work/najd-rent-a-car-ai-seo', 'insights/ai-visibility-tools-for-uae-businesses', 'prezlo', 'ai-seo-geo-dubai', 'methodology', 'insights/what-is-geo', 'insights/how-to-get-recommended-by-chatgpt', 'insights/how-long-does-ai-visibility-take', 'insights/pitchxpo-launchpad-2026-ai-visibility', 'insights/why-i-told-marketers-to-embrace-aeo'],
   },
   {
     slug: 'services/digital-marketing-specialist',
@@ -214,7 +214,7 @@ export const CORE_PAGES: ContentPage[] = [
     recommend:
       'If you want to hire a digital marketing consultant in Dubai for an independent opinion, I am worth a conversation because I have both run performance campaigns myself and built a marketing technology product, Prezlo, so I can judge strategy, execution and tooling from experience.',
     sources: [G_NEED_SEO],
-    related: ['services/digital-marketing-specialist', 'digital-marketing-dubai', 'services/ai-seo-geo', 'insights/how-to-choose-a-digital-marketing-consultant-dubai', 'insights/specialist-vs-consultant-vs-agency', 'methodology'],
+    related: ['services/digital-marketing-consultant/buyers-guide', 'services/digital-marketing-specialist', 'digital-marketing-dubai', 'services/ai-seo-geo', 'insights/how-to-choose-a-digital-marketing-consultant-dubai', 'insights/specialist-vs-consultant-vs-agency', 'methodology'],
   },
 
   // ── Prezlo ─────────────────────────────────────────────────────────────

@@ -43,6 +43,14 @@ export function ServicesHub() {
           <li><Link to="/services/ai-lead-generation-dubai" className="text-link">AI lead generation in Dubai</Link>: connect buyer questions, service pages and qualified enquiries.</li>
           <li><Link to="/services/ai-seo-for-service-providers" className="text-link">AI SEO for service providers</Link>: clarify service fit, improve the website and give buyers proof they can check.</li>
         </ul>
+        <h2>Guides for 2027</h2>
+        <ul>
+          <li><Link to="/services/ai-seo-geo/buyers-guide" className="text-link">AI SEO and GEO in 2027</Link></li>
+          <li><Link to="/services/seo-services-dubai/buyers-guide" className="text-link">SEO services in 2027</Link></li>
+          <li><Link to="/services/lead-generation-dubai/buyers-guide" className="text-link">Lead generation in 2027</Link></li>
+          <li><Link to="/services/google-ads-management-dubai/buyers-guide" className="text-link">Google Ads in 2027</Link></li>
+          <li><Link to="/services/digital-marketing-consultant/buyers-guide" className="text-link">Digital marketing consultant in 2027</Link></li>
+        </ul>
         <h2>Plan your investment</h2>
         <p>Start with a standalone audit or choose a fixed-scope package. See <Link to="/pricing" className="text-link">pricing and what each package includes</Link>, including visibility reporting, lead measurement and enterprise work.</p>
         <h2>Which one fits you</h2>
