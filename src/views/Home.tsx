@@ -32,7 +32,7 @@ export default function Home() {
       <div className="hero-copy">
         <p className="eyebrow"><span className="status-dot" /> DUBAI, UAE · WORKING WORLDWIDE</p>
         <h1 className="hero-title"><mark className="keyword-highlight">AI SEO expert</mark><br className="br-wide" /> and<br className="br-narrow" /> GEO consultant</h1>
-        <div className="hero-description"><p>I help brands in the UAE and Dubai get trusted and recommended for the most buyable keywords. If you are looking for someone who can turn AI search into qualified enquiries, then let’s talk.</p></div>
+        <div className="hero-description"><p>I help brands in the UAE and Dubai get trusted and recommended for the most buyable keywords. If you are looking for someone who can turn AI search into verified enquiries for your business, then let’s talk.</p></div>
         <ReviewPlatforms />
         <p className="hero-credentials"><span>10+ years in digital marketing</span><span>300+ brands</span></p>
         <Link className="hero-work-link plain-link" to="/work">Explore my work <span aria-hidden="true">↓</span></Link>

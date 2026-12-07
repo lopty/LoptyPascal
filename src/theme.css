@@ -807,3 +807,28 @@ html body .home .hero h1.hero-title .br-narrow { display: none; }
 .home .hero .hero-social { display: flex; align-items: center; gap: 18px; margin-top: 14px; }
 .home .hero .hero-social a { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; min-height: 28px; color: var(--theme-ink); }
 .home .hero .hero-social a:hover, .home .hero .hero-social a:focus-visible { color: var(--theme-accent); }
+
+/* Platform logos and social links share one line, each in its own brand colour. */
+.home .hero .hero-review-preview { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: 18px; }
+.home .hero .hero-review-preview .review-platform-marks { flex-wrap: nowrap; margin: 0; }
+.home .hero .hero-social { margin-top: 0; gap: 10px; padding-left: 18px; border-left: 1px solid rgba(0, 0, 0, .12); }
+.home .hero .hero-social a:hover, .home .hero .hero-social a:focus-visible { opacity: .75; }
+@media (max-width: 480px) {
+  .home .hero .hero-review-preview { gap: 10px; justify-content: space-between; }
+  .home .hero .hero-review-preview .review-platform-marks { gap: 10px; font-size: 12px; }
+  .home .hero .hero-social { gap: 4px; padding-left: 10px; }
+  .home .hero .hero-social a { min-width: 24px; }
+}
+@media (max-width: 360px) { .home .hero .hero-review-preview .review-platform-marks > span > span { display: none; } }
+
+/* Tablet (and narrow laptop): card rows of three read as tall thin columns, so they become full-width cards that stay short.
+   Client accounts put the name on the left and the words on the right. */
+@media (min-width: 601px) and (max-width: 1180px) {
+  html body .client-source-grid, html body .mention-grid, html body .insight-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 16px !important; }
+  html body .client-source-grid article { display: grid !important; grid-template-columns: 190px minmax(0, 1fr); column-gap: 24px; align-content: start; align-items: start; min-height: 0 !important; padding: 24px 28px !important; }
+  html body .client-source-grid article::before { display: none; }
+  html body .client-source-grid article > h3 { grid-column: 1; grid-row: 1 / span 3; margin: 0 !important; }
+  html body .client-source-grid article > :is(blockquote, p, .plain-link) { grid-column: 2; margin: 0 0 12px !important; }
+  html body .client-source-grid article > .plain-link { justify-self: start; margin: 0 !important; padding: 12px 16px; }
+  html body .mention-card, html body .insight-card { min-height: 0 !important; }
+}
