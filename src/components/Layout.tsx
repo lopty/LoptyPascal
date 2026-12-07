@@ -1,5 +1,6 @@
 import React from 'react';
-import { Link, NavLink } from 'react-router-dom';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import { useRevealMotion } from './useRevealMotion';
 import { BIO, CONTACT, NAME, NAV, PROFILES } from '../site';
 
 // Renders [label](/path) and [label](https://...) inside copy as real links.
@@ -52,7 +53,7 @@ function Header() {
 
 function Footer() {
   return (
-    <footer className="mt-24 border-t border-black/10 bg-neutral-50">
+    <footer className="site-footer mt-24 border-t border-black/10 bg-neutral-50">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[2fr_1fr_1fr]">
         <div>
           <p className="font-serif text-lg font-bold text-black">{NAME}</p>
@@ -92,8 +93,10 @@ function Footer() {
 }
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const { pathname } = useLocation();
+  useRevealMotion(pathname);
   return (
-    <div className="flex min-h-screen flex-col bg-white text-black">
+    <div className="site-layout flex min-h-screen flex-col bg-white text-black">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-white focus:p-2">Skip to content</a>
       <Header />
       <main id="main" className="flex-1">{children}</main>
@@ -109,7 +112,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 // The single next step offered on every page. No pressure language.
 export function NextStep({ heading = 'Talk to Lopty' }: { heading?: string }) {
   return (
-    <section aria-labelledby="next-step" className="mt-16 rounded-lg border border-black/10 bg-neutral-50 p-6 sm:p-8">
+    <section aria-labelledby="next-step" className="next-step mt-16 rounded-lg border border-black/10 bg-neutral-50 p-6 sm:p-8">
       <h2 id="next-step" className="font-serif text-2xl font-bold">{heading}</h2>
       <p className="mt-3 max-w-2xl text-black/70">
         Send a message with your website and what you want to achieve. You will get a straight answer on whether this is something I can help with.

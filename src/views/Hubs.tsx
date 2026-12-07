@@ -62,7 +62,7 @@ export function ServicesHub() {
 
 export function InsightsHub() {
   return (
-    <div className="mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
+    <div className="editorial-hub mx-auto max-w-4xl px-4 py-10 sm:px-6 sm:py-14">
       <Breadcrumbs trail={[{ label: 'Home', to: '/' }, { label: 'Insights' }]} />
       <h1 className="mt-6 font-serif text-3xl font-bold leading-tight sm:text-5xl">Insights on GEO, AI SEO, SEO and digital marketing</h1>
       <Byline />
@@ -121,7 +121,7 @@ export function IndustryHub({ hub }: { hub: HubSlug }) {
 
 export function Contact() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
+    <div className="contact-page mx-auto max-w-3xl px-4 py-10 sm:px-6 sm:py-14">
       <Breadcrumbs trail={[{ label: 'Home', to: '/' }, { label: 'Contact' }]} />
       <h1 className="mt-6 font-serif text-3xl font-bold leading-tight sm:text-5xl">Contact Lopty Pascal</h1>
       <Byline />

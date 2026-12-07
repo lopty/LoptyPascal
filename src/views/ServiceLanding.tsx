@@ -44,7 +44,7 @@ export default function ServiceLanding({ page }: { page: ContentPage }) {
           <p className="sx-small">Reviewed <time dateTime={page.published}>{formatDate(page.published!)}</time> by <Link to="/about">Lopty Pascal</Link></p>
         </div>
         <figure className="sx-portrait">
-          <img src="/lopty-pascal.webp" width="640" height="747" alt={`Lopty Pascal, ${cfg.role}`} />
+          <img src="/photos/lopty-speaking.webp" width="836" height="1198" alt={`Lopty Pascal, ${cfg.role}`} />
           <figcaption><strong>Lopty Pascal</strong><span>{cfg.role} · Co-founder of Prezlo</span></figcaption>
         </figure>
       </header>
