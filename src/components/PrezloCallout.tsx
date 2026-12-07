@@ -4,8 +4,8 @@ import { PREZLO_URL } from '../site';
 export function PrezloCallout() {
   return <aside className="prezlo-callout section-shell" aria-label="Prezlo platform">
     <div>
-      <strong>Have a team and want a tool for this?</strong>
-      <span>Try Prezlo, the AI SEO and GEO platform I co-founded: audits, a weekly plan, drafting and AI visibility tracking.</span>
+      <strong>Need an AI SEO tool for your team?</strong>
+      <span>Prezlo is the AI SEO platform I co-founded for UAE businesses and in-house teams: audits, a weekly plan, drafting and AI visibility tracking.</span>
     </div>
     <a className="btn-primary" href={PREZLO_URL} target="_blank" rel="noopener noreferrer">Try Prezlo ↗</a>
   </aside>;

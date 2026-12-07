@@ -222,14 +222,25 @@ export const CORE_PAGES: ContentPage[] = [
     slug: 'prezlo',
     kind: 'page',
     navLabel: 'Prezlo',
-    title: 'Prezlo: The AI Visibility Platform Lopty Pascal Co-Founded and Built',
+    title: 'Prezlo: AI SEO Tool and Platform for UAE Businesses',
     description: 'I co-founded and built Prezlo, a platform that helps brands and professionals be found, verified and recommended by AI assistants. What it does and why I built it.',
-    h1: 'Prezlo, the AI visibility platform I co-founded and built',
+    h1: 'Prezlo, an AI SEO platform for UAE businesses and teams',
     answer: [
       'Prezlo is a platform that makes businesses and professionals easier for AI assistants to find, verify and recommend. I co-founded it and built it. Brands and individuals use it to see how AI tools describe them, to fix what is missing or wrong, and to follow their progress over time.',
       'It is also the clearest evidence of how I think about AI SEO and GEO: I did not only read about the problem, I built a product for it.',
     ],
     sections: [
+      {
+        h: 'An AI SEO tool for in-house teams',
+        p: [
+          'If your AI SEO team is one marketer or a whole department, Prezlo gives it one place to work: an audit of what is holding the brand back, a weekly plan, article drafting for approval and tracking of how assistants answer buyer questions. It works as AI SEO software beside your existing website, not as a replacement for it.',
+        ],
+        list: [
+          'Marketing teams that want an AI visibility tool with clear next actions.',
+          'UAE service businesses that need a GEO tool without hiring a specialist first.',
+          'Agencies and consultants managing AI search work for several brands.',
+        ],
+      },
       {
         h: 'Why I built it',
         p: [
@@ -267,6 +278,8 @@ export const CORE_PAGES: ContentPage[] = [
       'It is not a rank tracker. If you need keyword positions on Google, use Search Console.',
     ],
     faqs: [
+      { q: 'Is there an AI SEO tool for UAE businesses?', a: 'Yes. Prezlo is an AI SEO and GEO platform that I co-founded in Dubai. It checks how AI assistants describe your business and plans what to fix.' },
+      { q: 'What should an AI SEO platform do for a team?', a: 'Show where the brand stands, turn findings into tasks, help produce accurate content and track results, while your team approves what is published.' },
       { q: 'Who built Prezlo?', a: 'I co-founded Prezlo and built the platform. I am based in Dubai.' },
       { q: 'Is Prezlo only for companies?', a: 'No. It is used by companies and by individual professionals who want AI assistants to describe them accurately.' },
       { q: 'Does using Prezlo mean ChatGPT will recommend me?', a: 'No tool can promise that. Prezlo improves the things you control, such as clear facts, consistent identity and useful content, and shows you whether mentions are increasing.' },

@@ -23,7 +23,7 @@ export const GUIDE_PAGES_2027: ContentPage[] = [
       { h: 'Who should move first', list: ['Real estate brokers and developers, where buyers compare firms before speaking to anyone.', 'Travel and car rental companies, where the question is specific and the booking follows quickly.', 'SaaS and B2B providers whose buyers shortlist with an assistant.', 'Clinics, hospitality and professional firms, where trust decides the enquiry.'] },
       { h: 'The work for the year', list: ['Quarter one: crawl access, indexing and a measured set of buyer questions.', 'Quarter two: service and answer pages built from those questions.', 'Quarter three: proof, reviews, profiles and independent mentions.', 'Quarter four: compare answers and enquiries with the starting record, then decide what continues.'] },
       { h: 'What to ask any AI SEO expert', p: ['Ask which questions they will track, what they will change on your site, what evidence they need from you and how they separate a mention from an enquiry. Be careful with anyone who promises a fixed place in an AI answer, because no one outside the assistant controls it.'] },
-      { h: 'If your team wants to do it themselves', p: ['[Prezlo](https://prezlo.io) is the platform I co-founded for this. A team can use it to check how assistants describe the brand, track buyer questions, see which visits arrive from AI and plan the next fixes.'] },
+      { h: 'An AI SEO tool for your team', p: ['[Prezlo](https://prezlo.io) is the AI SEO platform I co-founded for this. An AI SEO team in a UAE business can use it to check how assistants describe the brand, track buyer questions, see which visits arrive from AI and plan the next fixes.'] },
     ],
     wontDo: ['It will not promise that an assistant recommends you.', 'It will not publish claims you cannot show.', 'It will not treat a mention as a sale.'],
     faqs: [
@@ -52,7 +52,7 @@ export const GUIDE_PAGES_2027: ContentPage[] = [
       { h: 'What a 2027 scope should list', list: ['Technical repairs with an owner and a date.', 'The service and location pages to be written, by name.', 'How reviews, profiles and mentions will be earned.', 'The enquiry actions to be tracked: WhatsApp, calls and forms.', 'What you own when the agreement ends.'] },
       { h: 'A sensible year', list: ['First 30 days: audit, tracking and urgent fixes.', 'Months two to four: the pages with the clearest buying intent.', 'Months five to eight: authority, local profiles and sector pages.', 'Months nine to twelve: improve what ranks and retire what does not help.'] },
       { h: 'Signs an offer is weak', p: ['A promised position, a fixed number of links, reports that stop at impressions and no mention of your enquiries are all reasons to ask more questions before you sign.'] },
-      { h: 'The tool option for in-house teams', p: ['If you already have a writer and a developer, [Prezlo](https://prezlo.io) gives the team audits, a weekly plan, article drafting and AI visibility tracking in one place, so you can buy direction only when you need it.'] },
+      { h: 'An SEO tool for in-house teams', p: ['If you already have a writer and a developer, [Prezlo](https://prezlo.io) gives the team an AI SEO tool with audits, a weekly plan, article drafting and AI visibility tracking in one place, so you can buy direction only when you need it.'] },
     ],
     wontDo: ['It will not guarantee rankings for 2027 or any year.', 'It will not buy links in bulk.', 'It will not lock your content or accounts to me.'],
     faqs: [
