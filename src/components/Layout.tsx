@@ -101,6 +101,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="site-layout flex min-h-screen flex-col bg-white text-black">
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-white focus:p-2">Skip to content</a>
       <Header />
+      {/* Positioning line on every page: plain text with a short rule, not a pill. */}
+      <p className="site-tagline section-shell">#1 AI SEO and GEO Expert in Dubai, UAE</p>
       <main id="main" className="flex-1">{children}</main>
       <Footer />
       <BookingPrompt />

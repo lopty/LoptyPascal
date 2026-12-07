@@ -832,3 +832,8 @@ html body .home .hero h1.hero-title .br-narrow { display: none; }
   html body .client-source-grid article > .plain-link { justify-self: start; margin: 0 !important; padding: 12px 16px; }
   html body .mention-card, html body .insight-card { min-height: 0 !important; }
 }
+
+/* "#1 AI SEO and GEO Expert in Dubai, UAE", under the header on every page. */
+html body .site-tagline { display: flex; align-items: center; gap: 14px; width: 100%; max-width: 1240px; margin: 14px auto 0; padding-inline: 40px; font-size: 16px; font-weight: 300; line-height: 1.5; color: var(--theme-ink); background: none; border: 0; }
+html body .site-tagline::before { content: ''; flex: none; width: 44px; height: 2px; background: var(--theme-accent); }
+@media (max-width: 760px) { html body .site-tagline { padding-inline: 16px; margin-top: 10px; gap: 10px; font-size: 13.5px; } html body .site-tagline::before { width: 28px; } }
