@@ -6,6 +6,7 @@ import ContentTemplate from './components/ContentTemplate';
 import { HUB_SLUGS, PAGES } from './content';
 import Home from './views/Home';
 import Pricing from './views/Pricing';
+import SeoExpertDubai from './views/SeoExpertDubai';
 import { Contact, IndustryHub, InsightsHub, NotFound, ServicesHub } from './views/Hubs';
 
 function ScrollToTop() {
@@ -34,7 +35,7 @@ export default function App() {
         ))}
         {PAGES.map(page => (
           <Fragment key={page.slug}>
-            <Route path={`/${page.slug}`} element={<ContentTemplate page={page} />} />
+            <Route path={`/${page.slug}`} element={page.slug === 'services/seo-expert-dubai' ? <SeoExpertDubai page={page} /> : <ContentTemplate page={page} />} />
           </Fragment>
         ))}
         <Route path="*" element={<NotFound />} />

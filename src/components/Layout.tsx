@@ -65,6 +65,7 @@ function Footer() {
             {NAV.map(item => (
               <li key={item.to}><Link to={item.to} className="text-black/80 hover:text-luxury-accent">{item.label}</Link></li>
             ))}
+            <li><Link to="/services/seo-expert-dubai" className="text-black/80 hover:text-luxury-accent">SEO expert in Dubai</Link></li>
             <li><Link to="/methodology" className="text-black/80 hover:text-luxury-accent">Methodology</Link></li>
           </ul>
         </div>

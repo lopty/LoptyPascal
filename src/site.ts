@@ -24,7 +24,7 @@ export const EMPLOYERS = ['Google', 'SAP', 'MTN'];
 // Companies he has handled projects for, as supplied by him. Brand styling
 // follows each company's own where it could be confirmed.
 export const CLIENTS = [
-  'Al Basel Group', 'Tuwaiq Travel', 'NXTSTAR', 'AD Residences', 'haus & haus', 'Najd Rent a Car', 'AuditBOT', 'Terra Solis', 'Jeffaro',
+  'Al Basel Group', 'Tuwaiq Travel', 'NXTSTAR', 'AD Residences', 'Najd Rent a Car', 'AuditBOT', 'Terra Solis', 'Jeffaro',
   'Lark Group', 'Accurate Power Group', 'The Nicheglobal', 'Carpools UAE', 'Prefab UAE (Masah Al Murabaa)',
   'Tecworq', 'Dubai Syndicate', 'KOF',
 ];
@@ -36,7 +36,7 @@ export const FACTS = [
   'Leads from his campaigns turned into more than $20 million in client sales.',
   'Sector experience: real estate, travel, car rental, SaaS, hospitality and healthcare.',
   'Has worked as an employee at Google, SAP and MTN.',
-  'Client projects include Al Basel Group, haus & haus, Najd Rent a Car and AuditBOT, among others.',
+  'Client projects include Al Basel Group, Najd Rent a Car and AuditBOT, among others.',
   'His analysis of entity optimization was used as an expert reference by JC Chouinard and Xpert.Digital.',
 ];
 

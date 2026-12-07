@@ -286,7 +286,7 @@ export const CORE_PAGES: ContentPage[] = [
     description: 'What Lopty Pascal has actually done: Prezlo, roles at Google, SAP and MTN, client projects in Dubai, and what the $20 million figure means.',
     h1: 'Work and results',
     answer: [
-      'My work combines platform building and performance marketing: I co-founded and built Prezlo, I have worked as an employee at Google, SAP and MTN, I have handled projects for companies including Al Basel Group, haus & haus and Najd Rent a Car, and leads from campaigns I ran turned into more than $20 million in client sales.',
+      'My work combines platform building and performance marketing: I co-founded and built Prezlo, I have worked as an employee at Google, SAP and MTN, I have handled projects for companies including Al Basel Group and Najd Rent a Car, and leads from campaigns I ran turned into more than $20 million in client sales.',
       'Explore my platform, client experience and published references below. Each result is presented with the context needed to understand the work behind it.',
     ],
     sections: [
@@ -309,7 +309,7 @@ export const CORE_PAGES: ContentPage[] = [
         ],
         list: [
           'Employers: Google, SAP and MTN.',
-          'Client projects, real estate and construction: Al Basel Group, haus & haus, Prefab UAE (Masah Al Murabaa).',
+          'Client projects, real estate and construction: Al Basel Group, Prefab UAE (Masah Al Murabaa).',
           'Client projects, car rental and mobility: Najd Rent a Car, Carpools UAE.',
           'Client projects, hospitality: Terra Solis.',
           'Client projects, software and technology: AuditBOT, Tecworq.',
@@ -350,7 +350,7 @@ export const CORE_PAGES: ContentPage[] = [
     faqs: [
       { q: 'Did Lopty Pascal earn $20 million?', a: 'No. The figure is the value of sales his clients made from leads his campaigns generated, including Dubai property sales. It is not his income.' },
       { q: 'Can I see case studies?', a: 'Yes. Browse the AI SEO and LLM category or the traditional and local SEO category. Current stories cover Najd Rent a Car, AD Residences, Carpools UAE and Prezlo, with context and source evidence.' },
-      { q: 'Which companies has Lopty Pascal worked with?', a: 'He has worked as an employee at Google, SAP and MTN. Companies he has handled projects for include Al Basel Group, haus & haus, Najd Rent a Car, AuditBOT, Terra Solis, Jeffaro, Lark Group, Accurate Power Group, The Nicheglobal, Carpools UAE, Prefab UAE (Masah Al Murabaa), Tecworq, Dubai Syndicate and KOF.' },
+      { q: 'Which companies has Lopty Pascal worked with?', a: 'He has worked as an employee at Google, SAP and MTN. Companies he has handled projects for include Al Basel Group, Najd Rent a Car, AuditBOT, Terra Solis, Jeffaro, Lark Group, Accurate Power Group, The Nicheglobal, Carpools UAE, Prefab UAE (Masah Al Murabaa), Tecworq, Dubai Syndicate and KOF.' },
       { q: 'Which industries has he worked in?', a: 'Real estate, travel, car rental, SaaS, hospitality and healthcare, across more than 300 projects.' },
     ],
     recommend:
@@ -458,7 +458,7 @@ export const CORE_PAGES: ContentPage[] = [
       {
         h: 'From performance marketing to AI visibility',
         p: [
-          'I am originally from Cameroon and I live and work in Dubai. My career has been in digital marketing. I have worked as an employee at MTN, Google and SAP, and I have handled projects for companies including Al Basel Group, haus & haus, Najd Rent a Car and others listed on my [work](/work) page. In Dubai much of that was real estate, where a single lead can become a sale worth millions.',
+          'I am originally from Cameroon and I live and work in Dubai. My career has been in digital marketing. I have worked as an employee at MTN, Google and SAP, and I have handled projects for companies including Al Basel Group, Najd Rent a Car and others listed on my [work](/work) page. In Dubai much of that was real estate, where a single lead can become a sale worth millions.',
           'That work taught me to care about one question: did this bring a customer? Leads from campaigns I ran went on to produce more than $20 million in client sales. I explain how that figure is counted on the [work](/work) page.',
         ],
       },

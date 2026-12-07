@@ -34,8 +34,9 @@ export function ServicesHub() {
         ))}
       </div>
       <div className="prose-body mt-12">
-        <h2>Specialist AI search services</h2>
+        <h2>Specialist search services</h2>
         <ul>
+          <li><Link to="/services/seo-expert-dubai" className="text-link">SEO expert in Dubai</Link>: SEO and GEO planned around the enquiries you want.</li>
           <li><Link to="/services/ai-lead-generation-dubai" className="text-link">AI lead generation in Dubai</Link>: connect buyer questions, service pages and qualified enquiries.</li>
           <li><Link to="/services/ai-seo-for-service-providers" className="text-link">AI SEO for service providers</Link>: clarify service fit, improve the website and give buyers proof they can check.</li>
         </ul>
