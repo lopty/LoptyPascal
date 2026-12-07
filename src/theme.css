@@ -802,3 +802,8 @@ html body .home .hero h1.hero-title .br-narrow { display: none; }
   html body .home .hero h1.hero-title .br-wide { display: none; }
   html body .home .hero h1.hero-title .br-narrow { display: inline; }
 }
+
+/* Hero social links, on the row under the platform logos. */
+.home .hero .hero-social { display: flex; align-items: center; gap: 18px; margin-top: 14px; }
+.home .hero .hero-social a { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; min-height: 28px; color: var(--theme-ink); }
+.home .hero .hero-social a:hover, .home .hero .hero-social a:focus-visible { color: var(--theme-accent); }

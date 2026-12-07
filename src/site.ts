@@ -64,6 +64,7 @@ export const PROFILES = [
   { label: 'LinkedIn', url: CONTACT.linkedin },
   { label: 'Prezlo profile', url: PREZLO_PROFILE },
   { label: 'X', url: 'https://x.com/LoptyMobileltd' },
+  { label: 'Facebook', url: 'https://www.facebook.com/loptypascalofficial/' },
   { label: 'Instagram', url: 'https://www.instagram.com/loptypascal/' },
   { label: 'GitHub', url: 'https://github.com/lopty/' },
 ];
