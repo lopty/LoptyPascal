@@ -58,7 +58,6 @@ for (const { from, to } of REDIRECTS) {
   <head>
     <meta charset="UTF-8" />
     <title>Moved</title>
-    <meta name="robots" content="noindex" />
     <link rel="canonical" href="${target}" />
     <meta http-equiv="refresh" content="0; url=${target}" />
   </head>
