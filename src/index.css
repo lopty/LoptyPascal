@@ -512,3 +512,5 @@ footer { padding-bottom:70px; }
 .sx .sx-recommend{font-size:clamp(19px,2.2vw,25px);line-height:1.55;color:#202720;max-width:900px}
 @media(max-width:900px){.sx-hero,.sx-prezlo{grid-template-columns:1fr}.sx-cards,.sx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sx-stats>div{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.sx-cards,.sx-grid{grid-template-columns:1fr}.sx-prezlo{padding:26px}.sx-steps>li{grid-template-columns:1fr;gap:6px}.sx-portrait img{height:340px}}
+
+.article-table-wrap{overflow-x:auto;margin:20px 0 4px;border:1px solid #dce2d5;border-radius:14px;background:#fff}.article-table{width:100%;min-width:760px;border-collapse:collapse;font-size:14px;line-height:1.5}.article-table th,.article-table td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e8ece2}.article-table thead th{background:#f3f6ee;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#4d5a45}.article-table tbody tr:first-child th,.article-table tbody tr:first-child td{background:#f8fbf3}.article-table tbody th{font-weight:700}.article-table tbody tr:last-child th,.article-table tbody tr:last-child td{border-bottom:0}
