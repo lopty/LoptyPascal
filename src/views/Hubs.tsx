@@ -44,6 +44,9 @@ export function ServicesHub() {
           <li><Link to="/services/generative-engine-optimization-uae" className="text-link">Generative engine optimization in the UAE</Link>: make AI answer engines find, verify and describe your business.</li>
           <li><Link to="/services/geo-consultant-dubai" className="text-link">GEO consultant in Dubai</Link>: direct access, no agency layer.</li>
           <li><Link to="/services/ai-visibility-consultant-dubai" className="text-link">AI visibility consultant in Dubai</Link>: audit, fix and track what assistants say.</li>
+          <li><Link to="/services/llm-visibility-dubai" className="text-link">LLM visibility for UAE businesses</Link>: check and improve what ChatGPT, Gemini and Perplexity say about you.</li>
+          <li><Link to="/services/technical-seo-dubai" className="text-link">Technical SEO in Dubai</Link>: structure the site so Google and AI assistants can read it.</li>
+          <li><Link to="/services/aeo-expert-dubai" className="text-link">AEO expert in Dubai</Link>: answer engine optimization, so you are the source that gets quoted.</li>
           <li><Link to="/services/ai-seo-geo-consulting-dubai" className="text-link">AI SEO and GEO consulting in Dubai</Link>: audit, sprint, ongoing direction or a team session.</li>
           <li><Link to="/services/digital-marketing-audit-and-strategy-dubai" className="text-link">Digital marketing audit and strategy in Dubai</Link>: a ranked plan from your site, search, ads and tracking.</li>
           <li><Link to="/services/ai-lead-generation-dubai" className="text-link">AI lead generation in Dubai</Link>: connect buyer questions, service pages and qualified enquiries.</li>

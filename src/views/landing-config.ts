@@ -205,4 +205,43 @@ export const LANDINGS: Record<string, Landing> = {
     },
     next: { heading: 'Have your account reviewed', text: 'Send your website and tell me what the campaigns were meant to achieve. I will say what I would change.' },
   },
+  'services/llm-visibility-dubai': {
+    eyebrow: 'UAE · LLM VISIBILITY', role: 'LLM visibility for UAE businesses',
+    message: 'Hi Lopty, I want to know what ChatGPT and Gemini say about my business. My website is:',
+    method: 'HOW LLM VISIBILITY IS MEASURED', proof: ['najd', 'tuwaiq', 'ad', 'carpools'],
+    prezlo: { heading: 'Every answer is saved', text: 'Prezlo asks the same buyer questions on each assistant and saves the answer, the platform and the date, so a change can be checked.' },
+    compare: {
+      title: 'Check it by hand, use a tool or work with me?',
+      columns: ['What you compare', 'By hand', 'Tool only', 'With me'],
+      rows: [['What you get', 'A few answers you collect yourself', 'A dashboard of mentions', 'Findings, causes and a fix list'], ['Repeat checks', 'Easy to forget', 'Automatic', 'Scheduled and reported'], ['Fixing the cause', 'Your own', 'Not included', 'Planned and directed']],
+      note: 'If you have time and know the facts to check, a manual check is a fair start.',
+    },
+    next: { heading: 'Ask what the assistants say about you', text: 'Send your website and the questions buyers ask. I will show you the answers as they stand today.' },
+  },
+  'services/technical-seo-dubai': {
+    eyebrow: 'DUBAI, UAE · TECHNICAL SEO', role: 'Technical SEO in Dubai',
+    message: 'Hi Lopty, I want my site structure checked. My website is:',
+    method: 'WHY STRUCTURE COMES FIRST', proof: ['najd', 'tuwaiq', 'carpools', 'ad'],
+    prezlo: { heading: 'Structure you can recheck', text: 'Prezlo scans a site for the issues that block crawling and understanding, and lists what to fix first.' },
+    compare: {
+      title: 'Fix it in house, with your developer or with me?',
+      columns: ['What you compare', 'In house', 'Developer alone', 'With me'],
+      rows: [['Knowing what to fix', 'Needs SEO knowledge', 'Needs a clear brief', 'Ranked list with reasons'], ['Building the fix', 'Your team', 'Your developer', 'Briefs, or changes with agreed access'], ['Checking it worked', 'Manual', 'Often skipped', 'Recheck and record']],
+      note: 'A capable developer plus a clear brief is often all that is needed.',
+    },
+    next: { heading: 'Have your site structure reviewed', text: 'Send your website and tell me which services you want to be found for. I will say what is in the way.' },
+  },
+  'services/aeo-expert-dubai': {
+    eyebrow: 'DUBAI, UAE · AEO', role: 'AEO expert in Dubai',
+    message: 'Hi Lopty, I want my business quoted as the answer. My website and services are:',
+    method: 'WHAT AEO IS', proof: ['najd', 'tuwaiq', 'ad', 'carpools'],
+    prezlo: { heading: 'Test the answers, not guesses', text: 'Prezlo repeats your buyer questions on the assistants and keeps what each one answered, so you can see whether the page is being used.' },
+    compare: {
+      title: 'AEO, SEO or both?',
+      columns: ['What you compare', 'SEO', 'AEO', 'Both together'],
+      rows: [['Aim', 'Rank a page in a list', 'Be the source of the answer', 'One plan for both'], ['Main work', 'Technical base, pages, links', 'Questions, direct answers, evidence', 'Shared foundations first'], ['Judged by', 'Rankings, clicks, enquiries', 'Whether you are quoted', 'Both, with dates']],
+      note: 'Most UAE businesses need both. The shared base is a readable site and clear facts.',
+    },
+    next: { heading: 'Ask for an AEO check', text: 'Share your website and the questions buyers ask. I will tell you which answers you are missing from.' },
+  },
 };
