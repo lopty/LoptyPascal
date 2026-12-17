@@ -244,4 +244,17 @@ export const LANDINGS: Record<string, Landing> = {
     },
     next: { heading: 'Ask for an AEO check', text: 'Share your website and the questions buyers ask. I will tell you which answers you are missing from.' },
   },
+  'services/ai-seo-freelancer-dubai': {
+    eyebrow: 'DUBAI, UAE · INDEPENDENT SPECIALIST', role: 'AI SEO and GEO freelancer in Dubai',
+    message: 'Hi Lopty, I am looking for an AI SEO and GEO specialist. My website and goal are:',
+    method: 'WHAT YOU GET FROM AN INDEPENDENT SPECIALIST', proof: ['najd', 'tuwaiq', 'ad', 'carpools'],
+    prezlo: { heading: 'Evidence you can open', text: 'The platform I built keeps each captured answer with its platform and date, so you can read what the assistants said before and after the work.' },
+    compare: {
+      title: 'Specialist, agency or in-house hire?',
+      columns: ['What you compare', 'Working with me', 'Typical agency', 'In-house hire'],
+      rows: [['Who does the thinking', 'The person you speak to', 'Often split between sales and delivery', 'Your hire, on their own'], ['Evidence of AI answers', 'Dated captures in Prezlo', 'Varies by agency', 'Needs tools bought and learned'], ['Capacity', 'One person, so I say when a job needs more', 'Large teams', 'One person']],
+      note: 'An agency fits better when you need a large team producing across many channels at once.',
+    },
+    next: { heading: 'Tell me what you need', text: 'Send your website and your main service. I will say whether I am the right fit and what the first step would be.' },
+  },
 };

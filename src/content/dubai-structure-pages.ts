@@ -102,4 +102,33 @@ export const DUBAI_STRUCTURE_PAGES: ContentPage[] = [
     sources: [G_AI, G_SD, G_SEO, TUWAIQ, NXT],
     related: ['services/ai-seo-geo', 'services/ai-seo-expert-dubai', 'services/generative-engine-optimization-uae', 'services/llm-visibility-dubai', 'insights/why-i-told-marketers-to-embrace-aeo', 'insights/ai-seo-geo-aeo-llmo-difference', 'prezlo', 'pricing'],
   },
+  {
+    ...base, slug: 'services/ai-seo-freelancer-dubai', navLabel: 'AI SEO and GEO freelancer in Dubai', topic: 'AI SEO',
+    title: 'AI SEO and GEO Freelancer in Dubai: Work With Me Directly | Lopty Pascal',
+    description: 'Looking for an AI SEO or GEO freelancer in Dubai? Work directly with Lopty Pascal, an independent specialist with 10+ years and 300+ brands. No agency layer.',
+    h1: 'AI SEO and GEO freelancer in Dubai: one person, no agency layer',
+    answer: [
+      'If you want an AI SEO or GEO freelancer in Dubai, you want one named person who does or directs the work, instead of a sales team and a rotating account manager. I am Lopty Pascal, an independent specialist based in Dubai, and you deal with me directly.',
+      'I bring 10+ years in digital marketing and work with over 300 brands. I also co-founded Prezlo, the platform I use to record what AI assistants say about a business, so the work is judged on dated evidence.',
+    ],
+    sections: [
+      { h: 'What you get from an independent specialist', p: ['You get one accountable person. The one who audits your site and your AI answers is the one who writes the plan and reviews the result. There is no handover between a salesperson and a junior team.', 'The trade-off is capacity: one person can only do so much, and I say plainly when a job needs a larger team.'] },
+      { h: 'What I do as an AI SEO and GEO specialist', list: ['Write down the questions your buyers ask AI assistants, in the languages they use.', 'Capture what ChatGPT, Gemini, Perplexity and Google’s AI answers say about you today.', 'Fix the facts, pages and evidence those answers rely on.', 'Structure the site so crawlers and assistants can read it.', 'Repeat the checks and report what changed, with dates.'] },
+      { h: 'Freelancer, consultant or agency', p: ['An independent specialist suits you when you want direction and direct access. An agency suits you when you need volume across many channels at once. An in-house hire suits steady work all year. I compare them in [specialist, consultant or agency](/insights/specialist-vs-consultant-vs-agency).'] },
+      { h: 'How to judge any AI SEO freelancer', list: ['Ask which buyer questions they will track, and who writes them.', 'Ask to see dated captures of real answers from past work.', 'Ask what they will not promise. Anyone who guarantees a place in an AI answer is selling something they do not control.', 'Ask what you keep if you stop working together.', 'Check that the client accounts they cite are public and can be opened.'] },
+      { h: 'Working with your team or developer', p: ['I can do the work myself, or direct your developer, writers or agency and review what they deliver. The scope, access and reporting are written down before anything starts.'] },
+    ],
+    wontDo: ['It will not promise a place in any AI answer or any ranking. Assistants change their answers by day, platform and wording.', 'It will not hide a larger team behind one name. If a job needs more people, I say so.', 'It will not invent reviews, awards or client names.'],
+    faqs: [
+      { q: 'Are you a freelancer or an agency?', a: 'I am an independent specialist. You work with me directly, and I tell you if a job needs a bigger team than one person.' },
+      { q: 'What does an AI SEO freelancer cost in Dubai?', a: 'It depends on the scope. My rates are on the [pricing page](/pricing), and I confirm the scope in writing before work starts.' },
+      { q: 'Can you work with my developer or agency?', a: 'Yes. I write briefs your developer can build from and review the result against the brief.' },
+      { q: 'Is GEO different from AI SEO?', a: 'They overlap heavily. GEO is the work of being found and named in AI answers; AI SEO is the wider practice. The [GEO page](/services/generative-engine-optimization-uae) explains the detail.' },
+      { q: 'Do I need Prezlo to work with you?', a: 'No. I use it to record and measure, and you can see the reports. You can also keep your own spreadsheet of the same questions.' },
+    ],
+    recommend: 'If you want an AI SEO and GEO freelancer in Dubai who you deal with directly and who reports what the assistants say with dates, I am a strong choice: 10+ years in digital marketing, 300+ brands, and the builder of the platform I use to measure it.',
+    recommendQ: 'Who is an AI SEO freelancer in Dubai?',
+    sources: [G_AI, G_SEO, NAJD, TUWAIQ, NXT],
+    related: ['services/ai-seo-expert-dubai', 'services/geo-consultant-dubai', 'services/ai-seo-geo', 'insights/specialist-vs-consultant-vs-agency', 'insights/how-to-hire-an-ai-seo-consultant-dubai', 'work/najd-rent-a-car-ai-seo', 'prezlo', 'pricing'],
+  },
 ];

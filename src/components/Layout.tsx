@@ -76,6 +76,7 @@ function Footer() {
             <li><Link to="/services/generative-engine-optimization-uae" className="text-black/80 hover:text-luxury-accent">Generative engine optimization</Link></li>
             <li><Link to="/services/ai-seo-geo-consulting-dubai" className="text-black/80 hover:text-luxury-accent">AI SEO and GEO consulting</Link></li>
             <li><Link to="/services/digital-marketing-audit-and-strategy-dubai" className="text-black/80 hover:text-luxury-accent">Digital marketing audit and strategy</Link></li>
+            <li><Link to="/services/ai-seo-freelancer-dubai" className="text-black/80 hover:text-luxury-accent">AI SEO freelancer in Dubai</Link></li>
             <li><Link to="/services/llm-visibility-dubai" className="text-black/80 hover:text-luxury-accent">LLM visibility</Link></li>
             <li><Link to="/services/technical-seo-dubai" className="text-black/80 hover:text-luxury-accent">Technical SEO in Dubai</Link></li>
             <li><Link to="/services/aeo-expert-dubai" className="text-black/80 hover:text-luxury-accent">AEO expert in Dubai</Link></li>
