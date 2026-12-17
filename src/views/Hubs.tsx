@@ -40,6 +40,12 @@ export function ServicesHub() {
           <li><Link to="/services/lead-generation-dubai" className="text-link">Lead generation in Dubai</Link>: ads, SEO and GEO tied to qualified enquiries.</li>
           <li><Link to="/services/google-ads-management-dubai" className="text-link">Google Ads management in Dubai</Link>: campaigns, landing pages and conversion tracking.</li>
           <li><Link to="/services/seo-expert-dubai" className="text-link">SEO expert in Dubai</Link>: SEO and GEO planned around the enquiries you want.</li>
+          <li><Link to="/services/ai-seo-expert-dubai" className="text-link">AI SEO expert in Dubai</Link>: be found and named in ChatGPT, Gemini and Perplexity.</li>
+          <li><Link to="/services/generative-engine-optimization-uae" className="text-link">Generative engine optimization in the UAE</Link>: make AI answer engines find, verify and describe your business.</li>
+          <li><Link to="/services/geo-consultant-dubai" className="text-link">GEO consultant in Dubai</Link>: direct access, no agency layer.</li>
+          <li><Link to="/services/ai-visibility-consultant-dubai" className="text-link">AI visibility consultant in Dubai</Link>: audit, fix and track what assistants say.</li>
+          <li><Link to="/services/ai-seo-geo-consulting-dubai" className="text-link">AI SEO and GEO consulting in Dubai</Link>: audit, sprint, ongoing direction or a team session.</li>
+          <li><Link to="/services/digital-marketing-audit-and-strategy-dubai" className="text-link">Digital marketing audit and strategy in Dubai</Link>: a ranked plan from your site, search, ads and tracking.</li>
           <li><Link to="/services/ai-lead-generation-dubai" className="text-link">AI lead generation in Dubai</Link>: connect buyer questions, service pages and qualified enquiries.</li>
           <li><Link to="/services/ai-seo-for-service-providers" className="text-link">AI SEO for service providers</Link>: clarify service fit, improve the website and give buyers proof they can check.</li>
         </ul>

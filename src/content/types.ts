@@ -8,6 +8,7 @@ export interface Section {
   h: string;
   p?: string[];
   list?: string[];
+  table?: { columns: string[]; rows: string[][] };
 }
 
 export interface Faq {

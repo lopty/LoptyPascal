@@ -18,6 +18,84 @@ export interface Landing {
 }
 
 export const LANDINGS: Record<string, Landing> = {
+  'services/ai-seo-expert-dubai': {
+    eyebrow: 'DUBAI, UAE · AI SEO', role: 'AI SEO expert in Dubai',
+    message: 'Hi Lopty, I want my business named by AI assistants. My website and services are:',
+    method: 'HOW I GET A BUSINESS NAMED BY AI', proof: ["najd","tuwaiq","ad","carpools"],
+    prezlo: { heading: 'Every answer is recorded', text: 'Prezlo saves what each assistant answers to your buyer questions, with the date and platform, so changes can be checked.' },
+    compare: {
+      title: 'An AI SEO expert, an agency or an in-house hire?',
+      columns: ["What you compare","Working with me","Typical agency","In-house hire"],
+      rows: [["Who does the thinking","The person you speak to","Often split between sales and delivery","Your hire, on their own"],["Evidence of AI answers","Dated captures in Prezlo","Varies by agency","Needs tools bought and learned"],["SEO and AI together","One plan","Varies","Depends on the person"],["Commitment","Audit or fixed scope","Usually a retainer","Salary, visa and notice period"]],
+      note: 'An agency fits better when you need a large team producing across many channels at once.',
+    },
+    next: { heading: 'Tell me which questions your buyers ask', text: 'Send your website and your main service. I will show you what the assistants answer today.' },
+  },
+  'services/generative-engine-optimization-uae': {
+    eyebrow: 'UAE · GEO', role: 'Generative engine optimization in the UAE',
+    message: 'Hi Lopty, I want GEO for my UAE business. My website and services are:',
+    method: 'WHAT GEO CHANGES IN PRACTICE', proof: ["najd","tuwaiq","ad","carpools"],
+    prezlo: { heading: 'A fixed question set', text: 'Prezlo repeats the same buyer questions across assistants, so changes in what they say are comparable over time.' },
+    compare: {
+      title: 'GEO, SEO or both?',
+      columns: ["What you compare","SEO","GEO","Both together"],
+      rows: [["Aim","Appear in search results","Be named and described in AI answers","One plan for both"],["Main work","Technical base, pages, links","Facts, evidence, answer checks","Shared foundations first"],["How it is judged","Rankings, clicks, enquiries","Mentions, correct descriptions, visits","Reported separately"]],
+      note: 'Most UAE businesses need both. The shared base is a readable site and clear facts.',
+    },
+    next: { heading: 'Ask for a GEO check', text: 'Share your website and the questions buyers ask. I will tell you what the assistants say now.' },
+  },
+  'services/ai-visibility-consultant-dubai': {
+    eyebrow: 'DUBAI, UAE · AI VISIBILITY', role: 'AI visibility consultant in Dubai',
+    message: 'Hi Lopty, I want an AI visibility audit. My website and competitors are:',
+    method: 'WHAT THE AUDIT SHOWS', proof: ["najd","ad","tuwaiq","carpools"],
+    prezlo: { heading: 'The audit runs on Prezlo', text: 'Prezlo records the answer, the platform and the date for every question, and lists which sources the answers rely on.' },
+    compare: {
+      title: 'Audit yourself or hire a consultant?',
+      columns: ["What you compare","Do it yourself","Tool only","With me"],
+      rows: [["What you get","Answers you collect by hand","A dashboard of mentions","Findings, causes and a fix list"],["Source analysis","Manual","Depends on the tool","Included"],["Fixes","Your own","Not included","Planned and directed"]],
+      note: 'If you have time and know the facts to check, a manual audit is a fair start.',
+    },
+    next: { heading: 'Request an AI visibility audit', text: 'Send your website and your main competitors. I will tell you what is in scope.' },
+  },
+  'services/geo-consultant-dubai': {
+    eyebrow: 'DUBAI, UAE · GEO CONSULTING', role: 'GEO consultant in Dubai',
+    message: 'Hi Lopty, I want a GEO consultant. My website and team setup are:',
+    method: 'HOW THE ENGAGEMENT WORKS', proof: ["najd","tuwaiq","ad","carpools"],
+    prezlo: { heading: 'Independent measurement', text: 'Prezlo reports what assistants answer, separate from whoever produces the content.' },
+    compare: {
+      title: 'Consultant, specialist or agency?',
+      columns: ["What you compare","GEO consultant","Specialist","Agency"],
+      rows: [["You get","Direction and review","A delivered task","Production at volume"],["Best when","Priorities are unclear","One job needs doing","Many channels at once"],["Commitment","Light","Per task","Usually a retainer"]],
+      note: 'Pick the agency if you need volume. Pick a consultant if you need the right priorities.',
+    },
+    next: { heading: 'Tell me about your team', text: 'Send your website and who currently works on it. I will suggest what to direct and what to hand over.' },
+  },
+  'services/ai-seo-geo-consulting-dubai': {
+    eyebrow: 'DUBAI, UAE · AI SEO AND GEO CONSULTING', role: 'AI SEO and GEO consultant in Dubai',
+    message: 'Hi Lopty, I want AI SEO and GEO consulting. My website and goal are:',
+    method: 'FOUR WAYS TO ENGAGE', proof: ["najd","tuwaiq","ad","carpools"],
+    prezlo: { heading: 'One system across every format', text: 'Whichever format you choose, Prezlo tracks the same question set, so audit, sprint and ongoing work are comparable.' },
+    compare: {
+      title: 'Which format fits?',
+      columns: ["What you compare","Audit","Fixed sprint","Ongoing direction"],
+      rows: [["Best when","You have a team to do the work","The site needs building or repair","Foundations are in place"],["You receive","A ranked action plan","Fixes, pages and tracking","Reviews, pages and reporting"],["Who does the work","Your team","I lead the agreed scope","Shared, with roles written down"]],
+      note: 'Many clients start with the audit and decide next steps once they see the findings.',
+    },
+    next: { heading: 'Choose a format', text: 'Share your website and goal. I will suggest where to start.' },
+  },
+  'services/digital-marketing-audit-and-strategy-dubai': {
+    eyebrow: 'DUBAI, UAE · AUDIT AND STRATEGY', role: 'Digital marketing consultant in Dubai',
+    message: 'Hi Lopty, I want a digital marketing audit. My website and channels are:',
+    method: 'WHAT THE AUDIT COVERS', proof: ["tuwaiq","najd","carpools","ad"],
+    prezlo: { heading: 'Tracking checked first', text: 'Prezlo adds AI visibility to the audit, so the plan covers search and assistants together.' },
+    compare: {
+      title: 'Audit only, or audit and strategy?',
+      columns: ["What you compare","Audit report","Audit and strategy","Ongoing direction"],
+      rows: [["You receive","Findings","Findings and a ranked plan","Plan, reviews and reporting"],["Who acts","Your team","Your team or agencies","Shared with me"],["Best when","You know how to fix things","You need priorities","You want an accountable lead"]],
+      note: 'Findings without a plan are rarely acted on, so the plan is part of the work.',
+    },
+    next: { heading: 'Ask for an audit', text: 'Share your website, your channels and your goal. I will tell you the scope.' },
+  },
   'services/ai-seo-geo/buyers-guide': {
     eyebrow: "AI SEO AND GEO · 2027", role: "AI SEO and GEO expert",
     message: "Hi Lopty, I am planning AI SEO for 2027. My website is:",

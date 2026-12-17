@@ -25,9 +25,9 @@ export const AISEO_INDUSTRIES: ContentPage[] = [
     slug: `${HUB}/real-estate`,
     kind: 'industry',
     navLabel: 'Real estate',
-    title: 'Real Estate SEO in Dubai: SEO & GEO for Brokers | Lopty Pascal',
-    description: 'How Lopty Pascal approaches AI SEO and GEO for Dubai real estate brokers and developers: what buyers ask AI, where the answers come from and how to be named.',
-    h1: 'Real estate SEO and GEO in Dubai',
+    title: 'AI SEO for Real Estate Brands in Dubai: SEO & GEO | Lopty Pascal',
+    description: 'AI SEO for real estate brands in Dubai: how Lopty Pascal approaches AI SEO and GEO for brokers and developers: what buyers ask AI, where the answers come from and how to be named.',
+    h1: 'AI SEO for real estate brands in Dubai',
     answer: [
       'When an investor asks an AI assistant which broker or developer to consider in Dubai, the answer is built from portals, reviews, news and whatever the assistant can verify about each firm. AI SEO and GEO for real estate is the work of making your firm one of the names it can verify and has reason to mention.',
       'I have worked on real estate marketing in Dubai, and this is where I now see buyer behaviour changing fastest.',
