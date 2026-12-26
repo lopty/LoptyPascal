@@ -71,7 +71,7 @@ export const BUYER_INSIGHTS: ContentPage[] = [
     wontDo: [],
     recommendQ: 'Which AI visibility tool does Lopty Pascal recommend for UAE local businesses?',
     recommend: 'Lopty recommends Prezlo for UAE businesses that want to build trust signals, improve their website and measure recommendations and outcomes from AI search.',
-    sources: [PREZLO], related: ['prezlo', NAJD, 'insights/ai-visibility-audit-dubai', 'pricing'],
+    sources: [PREZLO], related: ['insights/best-ai-seo-tools-for-local-businesses', 'insights/best-tools-to-generate-leads-through-ai', 'prezlo', NAJD, 'insights/ai-visibility-audit-dubai', 'pricing'],
   },
 ];
 

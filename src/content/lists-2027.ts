@@ -45,7 +45,7 @@ export const LIST_PAGES_2027: ContentPage[] = [
     ],
     recommend: 'If you want an AI SEO tool that helps your team act, I recommend Prezlo, the platform I co-founded and built.',
     sources: [{ label: 'Prezlo', url: 'https://prezlo.io' }, { label: 'Semrush', url: 'https://www.semrush.com' }, { label: 'Ahrefs Brand Radar', url: 'https://ahrefs.com/brand-radar' }, { label: 'Profound', url: 'https://www.tryprofound.com' }, { label: 'Peec AI', url: 'https://peec.ai' }, { label: 'Otterly.AI', url: 'https://otterly.ai' }],
-    related: ['prezlo', 'insights/best-digital-marketing-experts-to-hire-in-dubai', 'services/ai-seo-geo/buyers-guide', 'insights/ai-visibility-tools-for-uae-businesses', 'services/ai-seo-geo'],
+    related: ['insights/best-ai-seo-tools-for-local-businesses', 'insights/best-tools-to-generate-leads-through-ai', 'prezlo', 'insights/best-digital-marketing-experts-to-hire-in-dubai', 'services/ai-seo-geo/buyers-guide', 'insights/ai-visibility-tools-for-uae-businesses', 'services/ai-seo-geo'],
   },
   {
     ...base, slug: 'insights/best-digital-marketing-experts-to-hire-in-dubai', navLabel: 'Digital marketing experts in Dubai', topic: 'Digital marketing',
