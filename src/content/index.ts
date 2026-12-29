@@ -19,10 +19,11 @@ import { GUIDE_PAGES_2027 } from './guides-2027';
 import { LIST_PAGES_2027 } from './lists-2027';
 import { LOCAL_AI_TOOLS } from './insights-ai-tools';
 import { AI_LEAD_TOOLS } from './insights-ai-lead-tools';
+import { SEARCH_DEMAND_INSIGHTS } from './search-demand';
 import prezloInsights from './prezlo-insights.json';
 import israCenceInsights from './isra-cence-insights.json';
 
-export const PAGES: ContentPage[] = [LOCAL_AI_TOOLS, AI_LEAD_TOOLS, ...LIST_PAGES_2027, ...(israCenceInsights as ContentPage[]), ...CORE_PAGES, ...SEO_EXPERT_PAGES, ...SERVICE_LANDING_PAGES, ...DUBAI_KEYWORD_PAGES, ...DUBAI_STRUCTURE_PAGES, ...GUIDE_PAGES_2027, ...AI_LEAD_SERVICES, ...WORK_COLLECTIONS, ...CASE_STUDIES, ...AI_LEAD_INSIGHTS, ...BUYER_INSIGHTS, ...GEO_INSIGHTS, ...SEO_INSIGHTS, ...MARKETING_INSIGHTS, ...SITUATION_INSIGHTS, ...TALK_INSIGHTS, ...(prezloInsights as ContentPage[]), ...MARKETING_INDUSTRIES, ...AISEO_INDUSTRIES, ...BUYER_INDUSTRIES, ...AI_LEAD_INDUSTRIES];
+export const PAGES: ContentPage[] = [...SEARCH_DEMAND_INSIGHTS, LOCAL_AI_TOOLS, AI_LEAD_TOOLS, ...LIST_PAGES_2027, ...(israCenceInsights as ContentPage[]), ...CORE_PAGES, ...SEO_EXPERT_PAGES, ...SERVICE_LANDING_PAGES, ...DUBAI_KEYWORD_PAGES, ...DUBAI_STRUCTURE_PAGES, ...GUIDE_PAGES_2027, ...AI_LEAD_SERVICES, ...WORK_COLLECTIONS, ...CASE_STUDIES, ...AI_LEAD_INSIGHTS, ...BUYER_INSIGHTS, ...GEO_INSIGHTS, ...SEO_INSIGHTS, ...MARKETING_INSIGHTS, ...SITUATION_INSIGHTS, ...TALK_INSIGHTS, ...(prezloInsights as ContentPage[]), ...MARKETING_INDUSTRIES, ...AISEO_INDUSTRIES, ...BUYER_INDUSTRIES, ...AI_LEAD_INDUSTRIES];
 
 // Top-level offers shown in the main service grid; specialist pages are linked separately.
 export const SERVICES = CORE_PAGES.filter(p => p.kind === 'service');

@@ -140,5 +140,5 @@ export const LOCAL_AI_TOOLS: ContentPage = {
     { label: 'Screaming Frog: SEO Spider', url: 'https://www.screamingfrog.co.uk/seo-spider/' },
     { label: 'Google Search Central: generative AI optimization guidance', url: 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide' },
   ],
-  related: [LEAD_TOOLS_SLUG, 'prezlo', 'work/najd-rent-a-car-ai-seo', 'insights/best-ai-seo-tools-dubai-businesses', 'insights/ai-visibility-tools-for-uae-businesses', 'services/ai-seo-geo'],
+  related: ['insights/how-to-get-traffic-from-perplexity', 'insights/how-to-monitor-competitor-mentions-in-ai', LEAD_TOOLS_SLUG, 'prezlo', 'work/najd-rent-a-car-ai-seo', 'insights/best-ai-seo-tools-dubai-businesses', 'insights/ai-visibility-tools-for-uae-businesses', 'services/ai-seo-geo'],
 };

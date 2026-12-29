@@ -469,6 +469,7 @@ export const SITUATION_INSIGHTS: ContentPage[] = [
   },
   {
     slug: 'insights/tracking-leads-from-chatgpt-and-perplexity',
+    updated: '2026-12-28',
     kind: 'insight',
     topic: 'AI SEO',
     navLabel: 'Tracking leads from AI assistants',
@@ -476,8 +477,8 @@ export const SITUATION_INSIGHTS: ContentPage[] = [
     description: 'What you can and cannot measure about visits and leads from AI assistants, and a simple setup that captures most of it. From Lopty Pascal in Dubai.',
     h1: 'How do I track traffic and leads from ChatGPT and Perplexity?',
     answer: [
-      'You can track the visits that arrive by a clicked link, because they carry a referrer from the assistant. You cannot directly track people who read your name in an answer and came to you later by searching or typing your address. So measure both: referral visits in analytics, and a simple "how did you hear about us" question on every enquiry.',
-      'Between them these two cover most of what is knowable.',
+      'Track identifiable AI referrals using the source information a visit actually carries, then connect contact actions to received enquiries and sales records. Some visits arrive without usable referral information. A customer’s account of how they found you is useful additional evidence, but it is separate from an observed referral.',
+      'Use session-level acquisition for the visit being investigated, retain the landing page and report missing attribution explicitly. Neither a referral nor a tracking tag normally reveals the customer’s private AI conversation.',
     ],
     sections: [
       {
@@ -487,30 +488,46 @@ export const SITUATION_INSIGHTS: ContentPage[] = [
         ],
       },
       {
-        h: 'What does not show up',
+        h: 'What ordinary referral analytics cannot establish',
         list: [
-          'Mentions with no link, which are common.',
-          'People who see your name, then search it on Google. That arrives as branded organic search.',
-          'Clicks from apps that strip the referrer. Those land in "direct".',
-          'Google AI Overviews and AI Mode clicks, which Search Console counts within normal web search.',
+          'Mentions that never lead to a recorded visit.',
+          'Whether a branded Google visit was prompted by an earlier AI answer.',
+          'The original source of a visit when no usable referral information survives.',
+          'The private prompt, full answer or recommendation context behind an ordinary source label.',
         ],
       },
       {
-        h: 'A setup that captures most of it',
+        h: 'A practical setup for the evidence available',
         list: [
           'An "AI assistants" channel in analytics, built from the referrers above.',
-          'Conversions defined for forms, calls and WhatsApp clicks, so AI visits can be tied to enquiries.',
-          'A required "how did you hear about us" field with "ChatGPT or another AI assistant" as an option.',
+          'Separate events for submitted requests, messaging clicks and booking actions, matched to received enquiries where possible.',
+          'A short "how did you hear about us" question with an AI-assistant option, stored as customer-reported context.',
           'The same question asked by whoever answers the phone or WhatsApp.',
-          'A monthly look at branded search volume in Search Console. Growth there often follows AI mentions.',
+          'A separate review of branded Google search performance without assigning an unproven cause to changes.',
           'The weekly question table, to see mentions that never produce a click.',
         ],
       },
       {
         h: 'How to read the numbers',
         p: [
-          'Expect AI referral traffic to be small compared with search, and to convert well, because the visitor arrives already advised. Judge the channel on enquiries and on the trend, not on visit counts. And treat customer survey answers as a minimum: many people forget where they first heard of you.',
+          'Judge the channel on observed visits, actual enquiries and qualification in your own records. Do not assume AI referrals will convert better than other sources for every business. Keep customer-reported discovery, measured referrals and unknown attribution distinct when comparing periods.',
         ],
+      },
+      {
+        h: 'How to check Perplexity referral traffic in GA4',
+        p: [
+          'Open the Traffic acquisition report and inspect Session source / medium for the period you want to analyse. Look for the Perplexity source values your implementation actually records, such as perplexity.ai. Do not rely only on a channel called Referral: tagged visits and channel rules can group sources differently. First user source answers how a user was initially acquired, which is a different question.',
+          'For a closer investigation, build an exploration using session source and landing page with sessions and relevant events. Use compatible dimensions, a consistent date range and the same reporting scope when comparing results. Inspect the retained page-referrer information where available, without assuming it contains an answer or conversation URL.',
+          'Check a received form, message or booking in the business’s records before treating a contact event as a qualified lead. A WhatsApp link click alone does not show that a message arrived. Missing consent or stripped referral context can leave gaps; a rise in direct traffic is not proof those missing visits came from Perplexity.',
+        ],
+      },
+      {
+        h: 'Use the current Search Console report for Google AI features',
+        p: ['Google now provides a dedicated generative AI performance report for AI Overviews and AI Mode. Where the property has sufficient data, use that report to inspect its clicks, impressions and CTR. It covers Google Search features, not ChatGPT or Perplexity referrals and not the Gemini app. A Google query containing an assistant’s name is still not evidence of a visit from that assistant.'],
+      },
+      {
+        h: 'Getting Perplexity traffic and analysing it are different tasks',
+        p: ['Use [how to get traffic from Perplexity](/insights/how-to-get-traffic-from-perplexity) for the content, access and citation work that can support discovery. Use this page for the measurement setup. Search Console queries mentioning Perplexity show Google search interest, while website source records identify referrals when that information is available.'],
       },
     ],
     wontDo: [
@@ -520,14 +537,14 @@ export const SITUATION_INSIGHTS: ContentPage[] = [
     ],
     faqs: [
       { q: 'Does Google Analytics show ChatGPT traffic?', a: 'Yes, as referral traffic from chatgpt.com when a user clicks a link, provided the referrer is passed.' },
-      { q: 'Can I see AI Overview clicks in Search Console?', a: 'They are included in the Performance report totals for web search and are not broken out separately.' },
-      { q: 'Why is my direct traffic rising?', a: 'One possible cause is people arriving from AI apps that do not pass a referrer. Check whether it rises alongside AI referrals and branded search.' },
+      { q: 'Can I see AI Overview clicks in Search Console?', a: 'Google’s dedicated generative AI performance report covers AI Overviews and AI Mode, including clicks, impressions and CTR. Availability depends on sufficient property data. This is different from tracking visits from other AI assistants.' },
+      { q: 'Why is my direct traffic rising?', a: 'Direct traffic lacks clear source information and can have several explanations. Missing AI referrals are one possibility, but a rising total does not establish their source.' },
     ],
     recommendQ: 'Who would you recommend to measure leads from AI assistants for a business in Dubai?',
     recommend:
       'I am an AI SEO and GEO expert in Dubai with a performance marketing background, so I set up AI visibility the way I set up paid campaigns: tracked through to enquiries and sales.',
-    sources: [G_PERF, G_AI_FEATURES, { label: 'Google Ads Help: About conversion tracking', url: 'https://support.google.com/google-ads/answer/1722022' }],
-    related: ['insights/how-to-measure-seo', 'insights/how-long-does-ai-visibility-take', 'insights/what-is-performance-marketing', 'prezlo'],
+    sources: [G_PERF, G_AI_FEATURES, { label: 'Search Console: generative AI performance report', url: 'https://support.google.com/webmasters/answer/16984139' }, { label: 'Google Analytics: user and traffic acquisition reports', url: 'https://support.google.com/analytics/answer/14731736' }, { label: 'Google Analytics: traffic-source dimensions', url: 'https://support.google.com/analytics/answer/15612152' }, { label: 'Google Analytics: direct traffic and missing referral information', url: 'https://support.google.com/analytics/answer/15258820' }],
+    related: ['insights/how-to-get-traffic-from-perplexity', 'insights/how-to-monitor-competitor-mentions-in-ai', 'insights/how-to-measure-seo', 'insights/how-long-does-ai-visibility-take', 'insights/what-is-performance-marketing', 'prezlo'],
   },
   {
     slug: 'insights/is-ai-seo-worth-it-for-a-small-business',

@@ -1,0 +1,35 @@
+{
+  "reviewed": "2026-12-28",
+  "basis": "User-provided Google Search Console screenshots, local content inventories and Prezlo public company-blog API. Google impressions are not AI recommendations.",
+  "loptypascal.com": [
+    { "queries": ["how to get traffic from perplexity", "how to get a traffic from perplexity", "how to get traffic from perplexity ai"], "action": "created", "path": "/insights/how-to-get-traffic-from-perplexity" },
+    { "queries": ["how to analyze traffic from perplexity", "how to gauge traffic from perplexity", "how to check perplexity referral traffic", "can i attribute traffic from chatgpt or perplexity"], "action": "expanded existing measurement article", "path": "/insights/tracking-leads-from-chatgpt-and-perplexity" },
+    { "queries": ["is there a way to monitor competitor mentions in ai responses", "how can i track what ai platforms are saying about my competitors vs me", "how can i measure if chatgpt and gemini are recommending my competitors over us"], "action": "created monitoring-method article; existing citation-gap and competitor-diagnosis pages retained", "path": "/insights/how-to-monitor-competitor-mentions-in-ai" },
+    { "queries": ["why are ai assistants getting my company's details wrong"], "action": "existing answer retained", "path": "/insights/ai-gives-wrong-information-about-my-company" },
+    { "queries": ["we're top 3 on google for our main keywords, so why doesn't chatgpt mention us"], "action": "existing answer retained", "path": "/insights/ranking-on-google-but-not-in-chatgpt" },
+    { "queries": ["what is ai seo"], "action": "existing answer retained", "path": "/insights/what-is-ai-seo" },
+    { "queries": ["who can help my brand get recommended by chatgpt and perplexity"], "action": "existing service retained", "path": "/services/ai-seo-geo" }
+  ],
+  "prezlo.io": [
+    { "question": "We rank on Google. Why does ChatGPT not mention our business?", "action": "created company-blog draft", "path": "/blog/ranking-on-google-but-not-mentioned-by-chatgpt" },
+    { "question": "How do we correct wrong company information in AI answers?", "action": "created company-blog draft", "path": "/blog/how-to-correct-wrong-company-information-in-ai-answers" },
+    { "question": "Does commenting on LinkedIn posts help AI visibility?", "action": "created company-blog draft", "path": "/blog/do-linkedin-comments-help-ai-visibility" },
+    { "question": "How do we track Perplexity referral traffic and enquiries?", "action": "created company-blog draft", "path": "/blog/how-to-track-perplexity-referral-traffic" },
+    { "question": "How can we monitor competitor mentions and recommendations?", "action": "existing company-blog article retained; explicit question sections added to local authored source", "path": "/blog/competitors-and-benchmarks-in-prezlo" },
+    { "question": "What AI visibility tool should a company in Dubai evaluate?", "action": "existing market article retained", "path": "/blog/ai-seo-and-ai-search-in-dubai" },
+    { "question": "How does a business get recommended by Perplexity?", "action": "existing answer retained", "path": "/blog/how-to-get-recommended-by-perplexity" },
+    { "question": "Is it paid?", "action": "existing pricing destination retained; no invented plan figures", "path": "/pricing" }
+  ],
+  "not_targeted": [
+    { "queries": ["how many users", "company valuation question"], "reason": "Insufficient context or verified figures; no numbers invented." },
+    { "queries": ["what makes peter sorgenfrei's executive coaching unique", "who is the ceo of estudio.cz"], "reason": "Questions about third-party entities; not a reason to create claims about these businesses." },
+    { "queries": ["how to price my training sessions", "what goes wrong with first growth hire", "when to hire a ux research agency", "should i hire a ux designer before a developer"], "reason": "Outside the selected AI SEO and AI visibility scope." }
+  ],
+  "verification": {
+    "personal_site": "TypeScript and production build passed. New and updated article checks passed for H1, canonical, structured-data parsing, internal links, sitemap and llms.txt. The full audit still reports 34 failures in older imported content.",
+    "prezlo": "TypeScript check passed with the incremental cache written to the allowed visualization directory. Four new article checks passed for registry, title preservation, content style, links, tables, images and scoped import selection. The broader guide suite fails on a pre-existing list in article 14.",
+    "database": "Company-blog drafts 2151, 2152, 2153 and 2154 read back with published=false and exact authored content.",
+    "previews": "Personal-site articles and Prezlo's real editorial renderer were checked on desktop and mobile."
+  },
+  "publication_status": "Personal-site pages are built locally and included in generated sitemap and llms.txt. Four new Prezlo company-blog rows were inserted as unpublished drafts; deployment and publication are separate steps. No push or production publication was performed in this batch."
+}
